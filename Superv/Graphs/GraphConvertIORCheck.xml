@@ -1,0 +1,234 @@
+<!DOCTYPE Dataflow>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>GraphConvertIORCheck</node-name>
+   <kind>1</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>GraphConvertIORCheck</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>string</inParameter-type>
+      <inParameter-name>SyrComponent\aContainer</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>string</inParameter-type>
+      <inParameter-name>SyrComponent\aComponent</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>string</outParameter-type>
+      <outParameter-name>MiscTypes\OutString</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>boolean</outParameter-type>
+      <outParameter-name>MiscTypes\OutBool</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>char</outParameter-type>
+      <outParameter-name>MiscTypes\OutChar</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>short</outParameter-type>
+      <outParameter-name>MiscTypes\OutShort</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>MiscTypes\OutLong</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>float</outParameter-type>
+      <outParameter-name>MiscTypes\OutFloat</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>MiscTypes\OutDouble</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>SuperVisionTest::Adder</outParameter-type>
+      <outParameter-name>MiscTypes\OutObjRef</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list/>
+   <creation-date>30/7/2003 - 14:23:52</creation-date>
+   <lastmodification-date>11/9/2003 - 15:45:18</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>JR</author>
+   <container>?</container>
+   <comment>Check conversions of IOR</comment>
+   <x-position>0</x-position>
+   <y-position>0</y-position>  </node> </info-list>
+ <node-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>SyrComponent</node-name>
+   <kind>3</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>SyrComponent</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>string</inParameter-type>
+      <inParameter-name>aContainer</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>string</inParameter-type>
+      <inParameter-name>aComponent</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>string</outParameter-type>
+      <outParameter-name>anIOR</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list>
+<PyFunction>
+<FuncName>SyrComponent</FuncName>
+     <PyFunc><![CDATA[from LifeCycleCORBA import *       ]]></PyFunc>
+     <PyFunc><![CDATA[def SyrComponent( aContainer , aComponent ) :       ]]></PyFunc>
+     <PyFunc><![CDATA[    print "SyrComponent(",aContainer,",",aComponent,")"       ]]></PyFunc>
+     <PyFunc><![CDATA[    orb = CORBA.ORB_init([], CORBA.ORB_ID)       ]]></PyFunc>
+     <PyFunc><![CDATA[    print "SyrComponent orb",orb     ]]></PyFunc>
+     <PyFunc><![CDATA[    lcc = LifeCycleCORBA(orb)       ]]></PyFunc>
+     <PyFunc><![CDATA[    print "SyrComponent lcc",lcc     ]]></PyFunc>
+     <PyFunc><![CDATA[    print "SyrComponent(",aContainer,",",aComponent,")"       ]]></PyFunc>
+     <PyFunc><![CDATA[    ComponentRef = lcc.FindOrLoadComponent( aContainer , aComponent )       ]]></PyFunc>
+     <PyFunc><![CDATA[    print "SyrComponent(",aContainer,",",aComponent,") --> ",ComponentRef       ]]></PyFunc>
+     <PyFunc><![CDATA[    IOR = orb.object_to_string( ComponentRef )  ]]></PyFunc>
+     <PyFunc><![CDATA[    return IOR  ]]></PyFunc>
+     <PyFunc><![CDATA[?]]></PyFunc>    </PyFunction>   </PyFunction-list>
+   <creation-date>11/9/2003 - 15:45:18</creation-date>
+   <lastmodification-date>11/9/2003 - 15:45:18</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>JR</author>
+   <container>?</container>
+   <comment>InLine Node</comment>
+   <x-position>14</x-position>
+   <y-position>114</y-position>  </node>
+  <node>
+<component-name>TypesCheck</component-name>
+   <interface-name>TypesCheck</interface-name>
+   <node-name>MiscTypes</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>MiscTypes</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>string</inParameter-type>
+      <inParameter-name>InString</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>boolean</inParameter-type>
+      <inParameter-name>InBool</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>char</inParameter-type>
+      <inParameter-name>InChar</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>short</inParameter-type>
+      <inParameter-name>InShort</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>InLong</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>float</inParameter-type>
+      <inParameter-name>InFloat</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>InDouble</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>SuperVisionTest::Adder</inParameter-type>
+      <inParameter-name>InObjRef</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>string</outParameter-type>
+      <outParameter-name>OutString</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>boolean</outParameter-type>
+      <outParameter-name>OutBool</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>char</outParameter-type>
+      <outParameter-name>OutChar</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>short</outParameter-type>
+      <outParameter-name>OutShort</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>OutLong</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>float</outParameter-type>
+      <outParameter-name>OutFloat</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>OutDouble</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>SuperVisionTest::Adder</outParameter-type>
+      <outParameter-name>OutObjRef</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list/>
+   <creation-date>11/9/2003 - 15:45:18</creation-date>
+   <lastmodification-date>11/9/2003 - 15:45:18</lastmodification-date>
+   <editor-release>1.05</editor-release>
+   <author>?</author>
+   <container>localhost/FactoryServer</container>
+   <comment>MiscTypes from TypesCheck</comment>
+   <x-position>284</x-position>
+   <y-position>28</y-position>  </node> </node-list>
+ <link-list>
+<link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InShort</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InString</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InBool</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InChar</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InLong</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InFloat</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InDouble</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>SyrComponent</fromnode-name>
+   <fromserviceparameter-name>anIOR</fromserviceparameter-name>
+   <tonode-name>MiscTypes</tonode-name>
+   <toserviceparameter-name>InObjRef</toserviceparameter-name>
+   <coord-list/>  </link> </link-list>
+ <data-list>
+<data>
+<fromnode-name>GraphConvertIORCheck</fromnode-name>
+   <fromserviceparameter-name>SyrComponent\aContainer</fromserviceparameter-name>
+   <tonode-name>SyrComponent</tonode-name>
+   <toserviceparameter-name>aContainer</toserviceparameter-name>
+   <data-value>
+<value-type>18</value-type>
+    <value>FactoryServerPy</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphConvertIORCheck</fromnode-name>
+   <fromserviceparameter-name>SyrComponent\aComponent</fromserviceparameter-name>
+   <tonode-name>SyrComponent</tonode-name>
+   <toserviceparameter-name>aComponent</toserviceparameter-name>
+   <data-value>
+<value-type>18</value-type>
+    <value>SyrControlComponent</value>   </data-value>
+   <coord-list/>  </data> </data-list></dataflow>

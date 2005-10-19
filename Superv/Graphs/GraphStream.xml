@@ -1,0 +1,444 @@
+<!DOCTYPE Dataflow>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>GraphStream</node-name>
+   <kind>9</kind>
+   <streamgraph-timeout>0</streamgraph-timeout>
+   <streamgraph-datastreamtrace>0</streamgraph-datastreamtrace>
+   <streamgraph-deltatime>0</streamgraph-deltatime>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>GraphStream</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Add\x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Add\y</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Sub\x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>StreamAdd\x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>StreamAdd\y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Div\z</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>StreamAdd\z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>Add\istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>StreamAdd\istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>Div\ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>StreamAdd\ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>StreamAdd\OStream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>23/4/2004 - 17:0:10</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>Test of DataStreamPorts in FactoryNodes</comment>
+   <x-position>0</x-position>
+   <y-position>0</y-position>  </node> </info-list>
+ <node-list>
+<node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>NewDataStream</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>NewDataStream</service-name>
+    <inParameter-list/>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>DataStream</outParameter-type>
+      <outParameter-name>DataStream</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:32</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:32</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>NewDataStream from DataStreamFactory</comment>
+   <x-position>4</x-position>
+   <y-position>10</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Add</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Add</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>OStream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:33</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Add from DataStreamFactory from DataStreamComponent</comment>
+   <x-position>6</x-position>
+   <y-position>370</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Sub</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Sub</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>Istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:33</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Sub from DataStreamFactory from DataStreamComponent</comment>
+   <x-position>234</x-position>
+   <y-position>216</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Mul</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Mul</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:33</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Mul from DataStreamFactory from DataStreamComponent</comment>
+   <x-position>448</x-position>
+   <y-position>342</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Div</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Div</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:33</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Div from DataStreamFactory from DataStreamComponent</comment>
+   <x-position>678</x-position>
+   <y-position>214</y-position>  </node>
+  <node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>StreamAdd</node-name>
+   <kind>2</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>StreamAdd</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>objref</inParameter-type>
+      <inParameter-name>this</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>OStream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>12/5/2004 - 10:38:33</creation-date>
+   <lastmodification-date>12/5/2004 - 10:38:33</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>Compute Node</comment>
+   <x-position>448</x-position>
+   <y-position>9</y-position>  </node> </node-list>
+ <link-list>
+<link>
+<fromnode-name>NewDataStream</fromnode-name>
+   <fromserviceparameter-name>DataStream</fromserviceparameter-name>
+   <tonode-name>StreamAdd</tonode-name>
+   <toserviceparameter-name>this</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>185</x>
+     <y>310</y>    </coord>
+    <coord>
+<x>185</x>
+     <y>437</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>ostream</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>199</x>
+     <y>343</y>    </coord>
+    <coord>
+<x>200</x>
+     <y>497</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>OStream</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>Istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>219</x>
+     <y>374</y>    </coord>
+    <coord>
+<x>218</x>
+     <y>529</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>426</x>
+     <y>408</y>    </coord>
+    <coord>
+<x>427</x>
+     <y>282</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Mul</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>648</x>
+     <y>309</y>    </coord>
+    <coord>
+<x>648</x>
+     <y>406</y>    </coord>   </coord-list>  </link> </link-list>
+ <data-list>
+<data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>Add\x</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>3</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>Add\y</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>7</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>Sub\x</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>StreamAdd\x</fromserviceparameter-name>
+   <tonode-name>StreamAdd</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>StreamAdd\y</fromserviceparameter-name>
+   <tonode-name>StreamAdd</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>2</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>Add\istream</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStream</fromnode-name>
+   <fromserviceparameter-name>StreamAdd\istream</fromserviceparameter-name>
+   <tonode-name>StreamAdd</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>136159896</value>   </data-value>
+   <coord-list/>  </data> </data-list></dataflow>

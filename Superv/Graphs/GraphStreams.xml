@@ -1,0 +1,973 @@
+<!DOCTYPE Dataflow>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>GraphStreams</node-name>
+   <kind>9</kind>
+   <streamgraph-timeout>1000</streamgraph-timeout>
+   <streamgraph-datastreamtrace>1</streamgraph-datastreamtrace>
+   <streamgraph-deltatime>1.5</streamgraph-deltatime>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>GraphStreams</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Loop\Index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Loop\Min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Loop\Max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Loop\Incr</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>Loop\z_Div</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>Loop\z_Div_1</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>Loop\y_Add</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>Loop\x_Sub</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>Loop\z_Div</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>Loop\z_Div_1</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>EndLoop\Index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>EndLoop\Min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>EndLoop\Max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>EndLoop\Incr</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>EndLoop\z_Div</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>EndLoop\z_Div_1</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>EndLoop\y_Add</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>EndLoop\x_Sub</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list/>
+   <creation-date>23/4/2004 - 18:20:13</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>JR</author>
+   <container>?</container>
+   <comment>Graph with DataStreamPorts CEA/EDF : Calcium</comment>
+   <x-position>0</x-position>
+   <y-position>0</y-position>  </node> </info-list>
+ <node-list>
+<node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Add</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Add</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>OStream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>10</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Add from DataStreamFactory</comment>
+   <x-position>255</x-position>
+   <y-position>171</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Sub</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Sub</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>Istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Sub from DataStreamFactory</comment>
+   <x-position>519</x-position>
+   <y-position>48</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Mul</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Mul</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Mul from DataStreamFactory</comment>
+   <x-position>724</x-position>
+   <y-position>142</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Div</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Div</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>FactoryServer</container>
+   <comment>Div from DataStreamFactory</comment>
+   <x-position>935</x-position>
+   <y-position>48</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Add_1</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Add</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>
+    <outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>OStream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>localhost/FactoryServer</container>
+   <comment>Add from DataStreamFactory</comment>
+   <x-position>252</x-position>
+   <y-position>499</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Sub_1</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Sub</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>
+    <inParameter>
+<inParameter-type>1</inParameter-type>
+     <inParameter-name>Istream</inParameter-name>
+     <inParameter-dependency>2</inParameter-dependency>
+     <inParameter-schema>0</inParameter-schema>
+     <inParameter-interpolation>0</inParameter-interpolation>
+     <inParameter-extrapolation>0</inParameter-extrapolation>    </inParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>localhost/FactoryServer</container>
+   <comment>Sub from DataStreamFactory</comment>
+   <x-position>516</x-position>
+   <y-position>385</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Mul_1</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Mul</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>localhost/FactoryServer</container>
+   <comment>Mul from DataStreamFactory</comment>
+   <x-position>731</x-position>
+   <y-position>487</y-position>  </node>
+  <node>
+<component-name>DataStreamFactory</component-name>
+   <interface-name>DataStreamFactory</interface-name>
+   <node-name>Div_1</node-name>
+   <kind>0</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Div</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>x</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>y</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>z</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list>
+<outParameter>
+<outParameter-type>1</outParameter-type>
+     <outParameter-name>ostream</outParameter-name>
+     <outParameter-dependency>2</outParameter-dependency>
+     <outParameter-values>0</outParameter-values>    </outParameter>   </DataStream-list>
+   <PyFunction-list/>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>localhost/FactoryServer</container>
+   <comment>Div from DataStreamFactory</comment>
+   <x-position>931</x-position>
+   <y-position>385</y-position>  </node>
+  <node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>Loop</node-name>
+   <kind>4</kind>
+   <coupled-node>EndLoop</coupled-node>
+   <service>
+<service-name>Loop</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Incr</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>z_Div</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>z_Div_1</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>y_Add</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>x_Sub</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Incr</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>z_Div</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>z_Div_1</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>y_Add</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>x_Sub</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list>
+<PyFunction>
+<FuncName>Init</FuncName>
+     <PyFunc><![CDATA[import time ]]></PyFunc>
+     <PyFunc><![CDATA[def Init(Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub) :   ]]></PyFunc>
+     <PyFunc><![CDATA[    if Min <= Max :   ]]></PyFunc>
+     <PyFunc><![CDATA[        Index = Min   ]]></PyFunc>
+     <PyFunc><![CDATA[    else :   ]]></PyFunc>
+     <PyFunc><![CDATA[        Index = Max   ]]></PyFunc>
+     <PyFunc><![CDATA[    time.sleep( 1 ) ]]></PyFunc>
+     <PyFunc><![CDATA[    return Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub ]]></PyFunc>    </PyFunction>
+    <PyFunction>
+<FuncName>More</FuncName>
+     <PyFunc><![CDATA[import time ]]></PyFunc>
+     <PyFunc><![CDATA[def More(Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub) :   ]]></PyFunc>
+     <PyFunc><![CDATA[    if Index < Max :   ]]></PyFunc>
+     <PyFunc><![CDATA[        DoLoop = 1   ]]></PyFunc>
+     <PyFunc><![CDATA[    else :   ]]></PyFunc>
+     <PyFunc><![CDATA[        DoLoop = 0   ]]></PyFunc>
+     <PyFunc><![CDATA[    time.sleep( 1 ) ]]></PyFunc>
+     <PyFunc><![CDATA[    return DoLoop,Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub ]]></PyFunc>    </PyFunction>
+    <PyFunction>
+<FuncName>Next</FuncName>
+     <PyFunc><![CDATA[import time ]]></PyFunc>
+     <PyFunc><![CDATA[def Next(Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub) :   ]]></PyFunc>
+     <PyFunc><![CDATA[    Index = Index + Incr   ]]></PyFunc>
+     <PyFunc><![CDATA[    time.sleep( 1 ) ]]></PyFunc>
+     <PyFunc><![CDATA[    return Index,Min,Max,Incr,Z_Div,Z_Div_1,y_Add,x_Sub ]]></PyFunc>    </PyFunction>   </PyFunction-list>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>?</comment>
+   <x-position>5</x-position>
+   <y-position>391</y-position>  </node>
+  <node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>EndLoop</node-name>
+   <kind>5</kind>
+   <coupled-node>Loop</coupled-node>
+   <service>
+<service-name>EndLoop</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>Incr</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>z_Div</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>z_Div_1</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>y_Add</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>double</inParameter-type>
+      <inParameter-name>x_Sub</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Incr</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>z_Div</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>z_Div_1</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>y_Add</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>double</outParameter-type>
+      <outParameter-name>x_Sub</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <DataStream-list/>
+   <PyFunction-list>
+<PyFunction>
+<FuncName>EndInit</FuncName>
+     <PyFunc><![CDATA[?]]></PyFunc>    </PyFunction>   </PyFunction-list>
+   <creation-date>21/5/2004 - 10:32:29</creation-date>
+   <lastmodification-date>21/5/2004 - 10:32:29</lastmodification-date>
+   <editor-release>2.0</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>?</comment>
+   <x-position>1158</x-position>
+   <y-position>393</y-position>  </node> </node-list>
+ <link-list>
+<link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>448</x>
+     <y>143</y>    </coord>
+    <coord>
+<x>449</x>
+     <y>237</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>708</x>
+     <y>237</y>    </coord>
+    <coord>
+<x>708</x>
+     <y>270</y>    </coord>
+    <coord>
+<x>449</x>
+     <y>270</y>    </coord>
+    <coord>
+<x>448</x>
+     <y>238</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>ostream</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>474</x>
+     <y>175</y>    </coord>
+    <coord>
+<x>474</x>
+     <y>297</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>OStream</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>Istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>497</x>
+     <y>207</y>    </coord>
+    <coord>
+<x>498</x>
+     <y>328</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>706</x>
+     <y>207</y>    </coord>
+    <coord>
+<x>706</x>
+     <y>114</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Mul</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>912</x>
+     <y>143</y>    </coord>
+    <coord>
+<x>911</x>
+     <y>208</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Div</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>z_Div</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>1147</x>
+     <y>537</y>    </coord>
+    <coord>
+<x>1148</x>
+     <y>113</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Div</fromnode-name>
+   <fromserviceparameter-name>ostream</fromserviceparameter-name>
+   <tonode-name>Add_1</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>233</x>
+     <y>626</y>    </coord>
+    <coord>
+<x>232</x>
+     <y>763</y>    </coord>
+    <coord>
+<x>1126</x>
+     <y>763</y>    </coord>
+    <coord>
+<x>1125</x>
+     <y>175</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Sub_1</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>445</x>
+     <y>478</y>    </coord>
+    <coord>
+<x>444</x>
+     <y>566</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul_1</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>703</x>
+     <y>582</y>    </coord>
+    <coord>
+<x>703</x>
+     <y>677</y>    </coord>
+    <coord>
+<x>445</x>
+     <y>678</y>    </coord>
+    <coord>
+<x>444</x>
+     <y>567</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add_1</fromnode-name>
+   <fromserviceparameter-name>ostream</fromserviceparameter-name>
+   <tonode-name>Sub_1</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>473</x>
+     <y>511</y>    </coord>
+    <coord>
+<x>473</x>
+     <y>627</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Add_1</fromnode-name>
+   <fromserviceparameter-name>OStream</fromserviceparameter-name>
+   <tonode-name>Sub_1</tonode-name>
+   <toserviceparameter-name>Istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>498</x>
+     <y>543</y>    </coord>
+    <coord>
+<x>497</x>
+     <y>658</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Mul_1</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>708</x>
+     <y>552</y>    </coord>
+    <coord>
+<x>707</x>
+     <y>450</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Sub_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div_1</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Mul_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>Div_1</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>913</x>
+     <y>479</y>    </coord>
+    <coord>
+<x>913</x>
+     <y>551</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Div_1</fromnode-name>
+   <fromserviceparameter-name>z</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>z_Div_1</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>1138</x>
+     <y>567</y>    </coord>
+    <coord>
+<x>1138</x>
+     <y>449</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Div_1</fromnode-name>
+   <fromserviceparameter-name>ostream</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>istream</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>229</x>
+     <y>297</y>    </coord>
+    <coord>
+<x>229</x>
+     <y>426</y>    </coord>
+    <coord>
+<x>475</x>
+     <y>425</y>    </coord>
+    <coord>
+<x>475</x>
+     <y>352</y>    </coord>
+    <coord>
+<x>1110</x>
+     <y>352</y>    </coord>
+    <coord>
+<x>1111</x>
+     <y>512</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>DoLoop</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>DoLoop</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Index</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>Index</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Index</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>201</x>
+     <y>236</y>    </coord>
+    <coord>
+<x>202</x>
+     <y>420</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Index</fromserviceparameter-name>
+   <tonode-name>Add_1</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>201</x>
+     <y>562</y>    </coord>
+    <coord>
+<x>202</x>
+     <y>422</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Min</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>Min</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Max</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>Max</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>Incr</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>Incr</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>y_Add</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>y_Add</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>y_Add</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>183</x>
+     <y>266</y>    </coord>
+    <coord>
+<x>182</x>
+     <y>593</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>y_Add</fromserviceparameter-name>
+   <tonode-name>Add_1</tonode-name>
+   <toserviceparameter-name>y</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>x_Sub</fromserviceparameter-name>
+   <tonode-name>EndLoop</tonode-name>
+   <toserviceparameter-name>x_Sub</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>x_Sub</fromserviceparameter-name>
+   <tonode-name>Sub</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>167</x>
+     <y>113</y>    </coord>
+    <coord>
+<x>167</x>
+     <y>625</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>Loop</fromnode-name>
+   <fromserviceparameter-name>x_Sub</fromserviceparameter-name>
+   <tonode-name>Sub_1</tonode-name>
+   <toserviceparameter-name>x</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>167</x>
+     <y>450</y>    </coord>
+    <coord>
+<x>168</x>
+     <y>624</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>EndLoop</fromnode-name>
+   <fromserviceparameter-name>DoLoop</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>DoLoop</toserviceparameter-name>
+   <coord-list/>  </link> </link-list>
+ <data-list>
+<data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\Index</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>Index</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\Min</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>Min</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\Max</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>Max</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>10</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\Incr</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>Incr</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\z_Div</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>z_Div</toserviceparameter-name>
+   <data-value>
+<value-type>7</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\z_Div_1</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>z_Div_1</toserviceparameter-name>
+   <data-value>
+<value-type>7</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\y_Add</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>y_Add</toserviceparameter-name>
+   <data-value>
+<value-type>7</value-type>
+    <value>4.5</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>GraphStreams</fromnode-name>
+   <fromserviceparameter-name>Loop\x_Sub</fromserviceparameter-name>
+   <tonode-name>Loop</tonode-name>
+   <toserviceparameter-name>x_Sub</toserviceparameter-name>
+   <data-value>
+<value-type>7</value-type>
+    <value>1.5</value>   </data-value>
+   <coord-list/>  </data> </data-list></dataflow>

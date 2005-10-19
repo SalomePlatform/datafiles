@@ -1,0 +1,54 @@
+<!DOCTYPE SuperGraph>
+<supergraph>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>GraphSIGSEGVPython</node-name>
+    <kind>1</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+<service-name>GraphSIGSEGVPython</service-name>
+     <inParameter-list/>
+     <outParameter-list/>    </service>
+    <DataStream-list/>
+    <PyFunction-list/>
+    <creation-date>9/12/2004 - 18:13:21</creation-date>
+    <lastmodification-date>10/12/2004 - 12:39:15</lastmodification-date>
+    <editor-release>2.0</editor-release>
+    <author>JR</author>
+    <container>?</container>
+    <comment>?</comment>
+    <x-position>0</x-position>
+    <y-position>0</y-position>   </node>  </info-list>
+  <node-list>
+<node>
+<component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>SIGSEGVPython</node-name>
+    <kind>3</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+<service-name>SIGSEGVPython</service-name>
+     <inParameter-list/>
+     <outParameter-list/>    </service>
+    <DataStream-list/>
+    <PyFunction-list>
+<PyFunction>
+<FuncName>SIGSEGVPython</FuncName>
+      <PyFunc><![CDATA[def SIGSEGVPython() :   ]]></PyFunc>
+      <PyFunc><![CDATA[	import libSIGNALSComponent_Swig  ]]></PyFunc>
+      <PyFunc><![CDATA[	s = libSIGNALSComponent_Swig.SIGNALSComponentEngine()    ]]></PyFunc>
+      <PyFunc><![CDATA[	s.SIGSEGVfunc()    ]]></PyFunc>
+      <PyFunc><![CDATA[?]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>10/12/2004 - 12:39:15</creation-date>
+    <lastmodification-date>10/12/2004 - 12:39:15</lastmodification-date>
+    <editor-release>2.0</editor-release>
+    <author>?</author>
+    <container>?</container>
+    <comment>Compute Node</comment>
+    <x-position>105</x-position>
+    <y-position>143</y-position>   </node>  </node-list>
+  <link-list/>
+  <data-list/> </dataflow></supergraph>

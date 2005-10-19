@@ -1,0 +1,304 @@
+<!DOCTYPE Dataflow>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>test_superv_basic_loop</node-name>
+   <kind>1</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>test_superv_basic_loop</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>fori\index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>fori\min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>fori\max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>fori\sum</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Add\incr</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Endfori\index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Endfori\min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Endfori\max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Endfori\sum</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list/>
+   <creation-date>2/5/2003 - 13:43:38</creation-date>
+   <lastmodification-date>19/9/2003 - 16:38:30</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>?</comment>
+   <x-position>0</x-position>
+   <y-position>0</y-position>  </node> </info-list>
+ <node-list>
+<node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>Add</node-name>
+   <kind>3</kind>
+   <coupled-node>?</coupled-node>
+   <service>
+<service-name>Add</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>sum</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>incr</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>Sum</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>incr</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list>
+<PyFunction>
+<FuncName>Sum</FuncName>
+     <PyFunc><![CDATA[def Sum(sum,incr): ]]></PyFunc>
+     <PyFunc><![CDATA[	result = sum+incr     ]]></PyFunc>
+     <PyFunc><![CDATA[	return result,incr     ]]></PyFunc>    </PyFunction>   </PyFunction-list>
+   <creation-date>19/9/2003 - 16:38:30</creation-date>
+   <lastmodification-date>19/9/2003 - 16:38:30</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>Python function</comment>
+   <x-position>220</x-position>
+   <y-position>40</y-position>  </node>
+  <node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>fori</node-name>
+   <kind>4</kind>
+   <coupled-node>Endfori</coupled-node>
+   <service>
+<service-name>fori</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>sum</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>sum</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list>
+<PyFunction>
+<FuncName>Init</FuncName>
+     <PyFunc><![CDATA[def Init(index,min,max,sum):   ]]></PyFunc>
+     <PyFunc><![CDATA[	if max > min :   ]]></PyFunc>
+     <PyFunc><![CDATA[		index = min   ]]></PyFunc>
+     <PyFunc><![CDATA[	else :   ]]></PyFunc>
+     <PyFunc><![CDATA[		index = max   ]]></PyFunc>
+     <PyFunc><![CDATA[	#print index,min,max,sum  ]]></PyFunc>
+     <PyFunc><![CDATA[	return index,min,max,sum   ]]></PyFunc>    </PyFunction>
+    <PyFunction>
+<FuncName>More</FuncName>
+     <PyFunc><![CDATA[def More(index,min,max,sum):   ]]></PyFunc>
+     <PyFunc><![CDATA[	OutLoop = 0  ]]></PyFunc>
+     <PyFunc><![CDATA[	if max > index :   ]]></PyFunc>
+     <PyFunc><![CDATA[		OutLoop = 1  ]]></PyFunc>
+     <PyFunc><![CDATA[	#print OutLoop,index,min,max,sum  ]]></PyFunc>
+     <PyFunc><![CDATA[	return OutLoop,index,min,max,sum   ]]></PyFunc>    </PyFunction>
+    <PyFunction>
+<FuncName>Next</FuncName>
+     <PyFunc><![CDATA[def Next(index,min,max,sum):   ]]></PyFunc>
+     <PyFunc><![CDATA[	index = index + 1   ]]></PyFunc>
+     <PyFunc><![CDATA[	#print index,min,max,sum  ]]></PyFunc>
+     <PyFunc><![CDATA[	return index,min,max,sum   ]]></PyFunc>    </PyFunction>   </PyFunction-list>
+   <creation-date>19/9/2003 - 16:38:30</creation-date>
+   <lastmodification-date>19/9/2003 - 16:38:30</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>?</comment>
+   <x-position>12</x-position>
+   <y-position>0</y-position>  </node>
+  <node>
+<component-name>?</component-name>
+   <interface-name>?</interface-name>
+   <node-name>Endfori</node-name>
+   <kind>5</kind>
+   <coupled-node>fori</coupled-node>
+   <service>
+<service-name>Endfori</service-name>
+    <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>index</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>min</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>max</inParameter-name>     </inParameter>
+     <inParameter>
+<inParameter-type>long</inParameter-type>
+      <inParameter-name>sum</inParameter-name>     </inParameter>    </inParameter-list>
+    <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>index</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>min</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>max</outParameter-name>     </outParameter>
+     <outParameter>
+<outParameter-type>long</outParameter-type>
+      <outParameter-name>sum</outParameter-name>     </outParameter>    </outParameter-list>   </service>
+   <Parameter-list/>
+   <PyFunction-list>
+<PyFunction/>   </PyFunction-list>
+   <creation-date>19/9/2003 - 16:38:30</creation-date>
+   <lastmodification-date>19/9/2003 - 16:38:30</lastmodification-date>
+   <editor-release>1.04</editor-release>
+   <author>?</author>
+   <container>?</container>
+   <comment>?</comment>
+   <x-position>432</x-position>
+   <y-position>0</y-position>  </node> </node-list>
+ <link-list>
+<link>
+<fromnode-name>Add</fromnode-name>
+   <fromserviceparameter-name>Sum</fromserviceparameter-name>
+   <tonode-name>Endfori</tonode-name>
+   <toserviceparameter-name>sum</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>DoLoop</fromserviceparameter-name>
+   <tonode-name>Endfori</tonode-name>
+   <toserviceparameter-name>DoLoop</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>index</fromserviceparameter-name>
+   <tonode-name>Endfori</tonode-name>
+   <toserviceparameter-name>index</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>index</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>incr</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>186</x>
+     <y>150</y>    </coord>
+    <coord>
+<x>187</x>
+     <y>34</y>    </coord>   </coord-list>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>min</fromserviceparameter-name>
+   <tonode-name>Endfori</tonode-name>
+   <toserviceparameter-name>min</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>max</fromserviceparameter-name>
+   <tonode-name>Endfori</tonode-name>
+   <toserviceparameter-name>max</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>fori</fromnode-name>
+   <fromserviceparameter-name>sum</fromserviceparameter-name>
+   <tonode-name>Add</tonode-name>
+   <toserviceparameter-name>sum</toserviceparameter-name>
+   <coord-list/>  </link>
+  <link>
+<fromnode-name>Endfori</fromnode-name>
+   <fromserviceparameter-name>DoLoop</fromserviceparameter-name>
+   <tonode-name>fori</tonode-name>
+   <toserviceparameter-name>DoLoop</toserviceparameter-name>
+   <coord-list>
+<coord>
+<x>8</x>
+     <y>215</y>    </coord>
+    <coord>
+<x>7</x>
+     <y>5</y>    </coord>
+    <coord>
+<x>747</x>
+     <y>5</y>    </coord>
+    <coord>
+<x>748</x>
+     <y>214</y>    </coord>   </coord-list>  </link> </link-list>
+ <data-list>
+<data>
+<fromnode-name>test_superv_basic_loop</fromnode-name>
+   <fromserviceparameter-name>fori\index</fromserviceparameter-name>
+   <tonode-name>fori</tonode-name>
+   <toserviceparameter-name>index</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>test_superv_basic_loop</fromnode-name>
+   <fromserviceparameter-name>fori\min</fromserviceparameter-name>
+   <tonode-name>fori</tonode-name>
+   <toserviceparameter-name>min</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>test_superv_basic_loop</fromnode-name>
+   <fromserviceparameter-name>fori\max</fromserviceparameter-name>
+   <tonode-name>fori</tonode-name>
+   <toserviceparameter-name>max</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>1001</value>   </data-value>
+   <coord-list/>  </data>
+  <data>
+<fromnode-name>test_superv_basic_loop</fromnode-name>
+   <fromserviceparameter-name>fori\sum</fromserviceparameter-name>
+   <tonode-name>fori</tonode-name>
+   <toserviceparameter-name>sum</toserviceparameter-name>
+   <data-value>
+<value-type>3</value-type>
+    <value>0</value>   </data-value>
+   <coord-list/>  </data> </data-list></dataflow>

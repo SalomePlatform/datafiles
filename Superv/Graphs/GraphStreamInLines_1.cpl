@@ -1,0 +1,77 @@
+DEBUT	GraphStreamInLines_1
+	TIMEOUT	300
+	TRACE	SANS
+	DELTA_T	0
+
+
+# Liste des codes
+
+	CODE	EndOfInitLoop
+		istream	I	IN	ENTIER
+		ostream	T	OUT	ENTIER
+	FIN	#EndOfInitLoop
+
+
+	CODE	EndSwitch
+		istream	T	IN	ENTIER
+		ostream	T	OUT	ENTIER
+	FIN	#EndSwitch
+
+
+	CODE	InitLoop
+		istream	T	IN	ENTIER
+		ostream	I	OUT	ENTIER
+	FIN	#InitLoop
+
+
+	CODE	IsOdd
+		istream	T	IN	ENTIER
+		ostream	I	OUT	ENTIER
+	FIN	#IsOdd
+
+
+	CODE	Switch
+		istream	T	IN	ENTIER
+		ostream	I	OUT	ENTIER
+	FIN	#Switch
+
+
+
+
+# Liste des instances
+
+	INSTANCE	IsOdd
+		CODE	IsOdd
+	FIN
+
+	INSTANCE	InitLoop
+		CODE	InitLoop
+	FIN
+
+	INSTANCE	EndOfInitLoop
+		CODE	EndOfInitLoop
+	FIN
+
+	INSTANCE	Switch
+		CODE	Switch
+	FIN
+
+	INSTANCE	EndSwitch
+		CODE	EndSwitch
+	FIN
+
+
+
+
+
+# Liste des liens
+
+	LIEN
+		IsOdd.ostream	0		=>	InitLoop.istream	TI	L1	EXTRANULL ;
+		InitLoop.ostream	0		=>	EndSwitch.istream	TI	L1	EXTRANULL ;
+		Switch.ostream	0		=>	IsOdd.istream	TI	L1	EXTRANULL ;
+		Switch.ostream	0		=>	EndOfInitLoop.istream	SCHENULL	INTERNULL	EXTRANULL ;
+		EndSwitch.ostream	0		=>	Switch.istream	TI	L1	EXTRANULL ;
+	FIN
+
+FIN

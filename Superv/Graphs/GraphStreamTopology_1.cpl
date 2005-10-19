@@ -1,0 +1,101 @@
+DEBUT	GraphStreamTopology_1
+	TIMEOUT	300
+	TRACE	SANS
+	DELTA_T	0
+
+
+# Liste des codes
+
+	CODE	Node_A_1
+		istream_A_1_1	T	IN	ENTIER
+		istream_A_1_2	T	IN	ENTIER
+		istream_A_1_3	T	IN	ENTIER
+	FIN	#Node_A_1
+
+
+	CODE	Node_A_2
+		istream_A_2_1	T	IN	ENTIER
+		ostream_A_2_1	T	OUT	ENTIER
+	FIN	#Node_A_2
+
+
+	CODE	Node_B_1
+		istream_B_1_1	T	IN	ENTIER
+		ostream_A_2_1	T	OUT	ENTIER
+	FIN	#Node_B_1
+
+
+	CODE	Node_B_2
+		istream_B_2_1	T	IN	ENTIER
+		ostream_B_2_1	T	OUT	ENTIER
+		ostream_B_2_2	T	OUT	ENTIER
+	FIN	#Node_B_2
+
+
+	CODE	Node_C_1
+		istream_B_2_1	T	IN	ENTIER
+		ostream_C_1_1	T	OUT	ENTIER
+	FIN	#Node_C_1
+
+
+	CODE	Node_C_2
+		istream_C_2_1	T	IN	ENTIER
+		ostream_C_1_1	T	OUT	ENTIER
+	FIN	#Node_C_2
+
+
+	CODE	Node_D_1
+		istream_C_2_1	T	IN	ENTIER
+		ostream_D_1_1	T	OUT	ENTIER
+	FIN	#Node_D_1
+
+
+
+
+# Liste des instances
+
+	INSTANCE	Node_A_1
+		CODE	Node_A_1
+	FIN
+
+	INSTANCE	Node_A_2
+		CODE	Node_A_2
+	FIN
+
+	INSTANCE	Node_B_1
+		CODE	Node_B_1
+	FIN
+
+	INSTANCE	Node_B_2
+		CODE	Node_B_2
+	FIN
+
+	INSTANCE	Node_C_1
+		CODE	Node_C_1
+	FIN
+
+	INSTANCE	Node_C_2
+		CODE	Node_C_2
+	FIN
+
+	INSTANCE	Node_D_1
+		CODE	Node_D_1
+	FIN
+
+
+
+
+
+# Liste des liens
+
+	LIEN
+		Node_A_2.ostream_A_2_1	0		=>	Node_A_1.istream_A_1_1	TI	L1	EXTRANULL ;
+		Node_B_2.ostream_B_2_1	0		=>	Node_A_1.istream_A_1_2	TI	L1	EXTRANULL ;
+		Node_B_2.ostream_B_2_2	0		=>	Node_A_2.istream_A_2_1	TI	L1	EXTRANULL ;
+		Node_C_1.ostream_C_1_1	0		=>	Node_A_1.istream_A_1_3	TI	L1	EXTRANULL ;
+		Node_D_1.ostream_D_1_1	0		=>	Node_B_2.istream_B_2_1	TI	L1	EXTRANULL ;
+		Node_D_1.ostream_D_1_1	0		=>	Node_C_2.istream_C_2_1	TI	L1	EXTRANULL ;
+		Node_D_1.ostream_D_1_1	0		=>	Node_B_1.istream_B_1_1	TI	L1	EXTRANULL ;
+	FIN
+
+FIN

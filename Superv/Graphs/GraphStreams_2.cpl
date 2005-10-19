@@ -1,0 +1,55 @@
+DEBUT	GraphStreams_2
+	TIMEOUT	1000
+	TRACE	SUCCINT
+	DELTA_T	1.5
+
+
+# Liste des codes
+
+	CODE	Add
+		istream	I	IN	ENTIER
+		ostream	I	OUT	ENTIER
+		OStream	I	OUT	ENTIER
+	FIN	#Add
+
+
+	CODE	Div
+		ostream	I	OUT	ENTIER
+	FIN	#Div
+
+
+	CODE	Sub
+		istream	I	IN	ENTIER
+		Istream	I	IN	ENTIER
+	FIN	#Sub
+
+
+
+
+# Liste des instances
+
+	INSTANCE	Div
+		CODE	Div
+	FIN
+
+	INSTANCE	Add_1
+		CODE	Add
+	FIN
+
+	INSTANCE	Sub_1
+		CODE	Sub
+	FIN
+
+
+
+
+
+# Liste des liens
+
+	LIEN
+		Div.ostream	0		=>	Add_1.istream	SCHENULL	INTERNULL	EXTRANULL ;
+		Add_1.ostream	0		=>	Sub_1.istream	SCHENULL	INTERNULL	EXTRANULL ;
+		Add_1.OStream	0		=>	Sub_1.Istream	SCHENULL	INTERNULL	EXTRANULL ;
+	FIN
+
+FIN

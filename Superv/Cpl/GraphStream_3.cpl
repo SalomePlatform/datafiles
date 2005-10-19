@@ -1,0 +1,31 @@
+DEBUT	GraphStream_3
+	TIMEOUT	300
+	TRACE	SANS
+	DELTA_T	0
+
+
+# Liste des codes
+
+	CODE	Div
+		ostream	I	OUT	ENTIER
+	FIN	#Div
+
+
+
+
+# Liste des instances
+
+	INSTANCE	Div
+		CODE	Div
+	FIN
+
+
+
+
+
+# Liste des liens
+
+	LIEN
+	FIN
+
+FIN

@@ -127,7 +127,7 @@
       <PyFunc><![CDATA[    #print "InitDisplay --> aView ", aView          ]]></PyFunc>
       <PyFunc><![CDATA[    #time.sleep(2)          ]]></PyFunc>
       <PyFunc><![CDATA[    medFile = "TimeStamps.med"        ]]></PyFunc>
-      <PyFunc><![CDATA[    medFile = os.getenv('KERNEL_ROOT_DIR') + '/examples/' + medFile        ]]></PyFunc>
+      <PyFunc><![CDATA[    medFile = os.getenv('DATA_DIR') + '/MedFiles/' + medFile        ]]></PyFunc>
       <PyFunc><![CDATA[    myResult = aVisu.ImportFile(medFile)        ]]></PyFunc>
       <PyFunc><![CDATA[    print "InitDisplay --> myResult ", myResult          ]]></PyFunc>
       <PyFunc><![CDATA[    return aVisu,myResult        ]]></PyFunc>

@@ -46,8 +46,8 @@ def Geometry(y1=50, y2=90):
     Chamfer_2 = MakeChamferEdge(Chamfer_1, 10, 10, 21, 31 )
     addToStudy(Chamfer_2, "Chamfer_2")
     #Import of the shape from "slots.brep"
-    thePath = os.getenv("KERNEL_ROOT_DIR")
-    theFileName = thePath + "/examples/slots.brep"
+    thePath = os.getenv("DATA_DIR")
+    theFileName = thePath + "/Shapes/Brep/slots.brep"
     theShapeForCut = ImportBREP(theFileName)
     addToStudy(theShapeForCut, "slot.brep_1")
     #Cut applying

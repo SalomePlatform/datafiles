@@ -1,13 +1,15 @@
 
 from SuperV import *
 
-GraphMacroNodes = Graph( '/home/Salome2/Ecole_Ete_a6/SUPERV_install/examples/GraphEssai.xml' )
+anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/GraphEssai.xml'
+GraphMacroNodes = Graph( anXmlFile )
 
 GraphMacroNodes.PrintLinks()
 
 GraphMacroNodes.SetName('GraphMacroNodes')
 
-Macro_SyrStruct = GraphMacroNodes.MNode( '/home/Salome2/Ecole_Ete_a6/SUPERV_install/examples/SyrStruct.xml' )
+anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/SyrStruct.xml'
+Macro_SyrStruct = GraphMacroNodes.MNode( anXmlFile )
 
 Macro_SyrStruct.PrintPorts()
 
@@ -69,7 +71,8 @@ GraphMacroNodes.IsExecutable()
 
 GraphMacroNodes.PrintPorts()
 
-Macro_SyrStruct_1 = GraphMacroNodes.MNode( '/home/Salome2/Ecole_Ete_a6/SUPERV_install/examples/SyrStruct.xml' )
+anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/SyrStruct.xml'
+Macro_SyrStruct_1 = GraphMacroNodes.MNode( anXmlFile )
 
 Macro_SyrStruct_1.Print()
 
@@ -93,8 +96,8 @@ MSyrStruct_1.Print()
 MSyrStruct_1.PrintPorts()
 
 
-
-GraphMacroNodes.Export( '/home/Salome2/Ecole_Ete_a6/SUPERV_build/examples/GraphMacroNodes.xml' )
+anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/GraphMacroNodes.xml'
+GraphMacroNodes.Export( anXmlFile )
 
 SyrStruct.Name()
 SyrStruct_1.Name()
@@ -115,7 +118,8 @@ Macro_SyrStruct_1.State()
 
 from SuperV import *
 
-GraphMacroNodes = Graph( '/home/Salome2/Ecole_Ete_a6/SUPERV_build/examples/GraphMacroNodes.xml' )
+anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/GraphMacroNodes.xml'
+GraphMacroNodes = Graph( anXmlFile )
 
 GraphMacroNodes.Name()
 

@@ -45,7 +45,7 @@ def DefTestVisu20_multi() :
     PyInitDisplay.append( '    #print "InitDisplay --> aView ", aView          ' )
     PyInitDisplay.append( '    #time.sleep(2)          ' )
     PyInitDisplay.append( '    medFile = "TimeStamps.med"        ' )
-    PyInitDisplay.append( '    medFile = os.getenv('KERNEL_ROOT_DIR') + '/examples/' + medFile        ' )
+    PyInitDisplay.append( '    medFile = os.getenv('DATA_DIR') + '/MedFiles/' + medFile        ' )
     PyInitDisplay.append( '    myResult = aVisu.ImportFile(medFile)        ' )
     PyInitDisplay.append( '    print "InitDisplay --> myResult ", myResult          ' )
     PyInitDisplay.append( '    return aVisu,myResult        ' )

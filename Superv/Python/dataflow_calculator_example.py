@@ -19,9 +19,9 @@ import batchmode_salome
 import SALOME_MED
 from batchmode_SuperV import *
 #==============================================================================
-datadir = os.getenv("SALOMEPRO_SRC")
+datadir = os.getenv("DATA_DIR")
 if len(datadir) != 0:
-        datadir=datadir+ "data/"
+        datadir=datadir+ "/MedFiles/"
 input_file  = datadir+'pointe.med'
 print 'dataflow_calculator_example.py',input_file
 str= os.getenv("HOME")

@@ -1,15 +1,15 @@
 
-# Generated python file of Graph GraphSwitch1
+# Generated python file of Graph GraphSwitch1_3
 
 from SuperV import *
 
-# Graph creation of GraphSwitch1
-def DefGraphSwitch1() :
-    GraphSwitch1 = Graph( 'GraphSwitch1' )
-    GraphSwitch1.SetName( 'GraphSwitch1' )
-    GraphSwitch1.SetAuthor( '' )
-    GraphSwitch1.SetComment( '' )
-    GraphSwitch1.Coords( 0 , 0 )
+# Graph creation of GraphSwitch1_3
+def DefGraphSwitch1_3() :
+    GraphSwitch1_3 = Graph( 'GraphSwitch1_3' )
+    GraphSwitch1_3.SetName( 'GraphSwitch1_3' )
+    GraphSwitch1_3.SetAuthor( '' )
+    GraphSwitch1_3.SetComment( '' )
+    GraphSwitch1_3.Coords( 0 , 0 )
     
     # Creation of Factory Nodes
     
@@ -20,11 +20,11 @@ def DefGraphSwitch1() :
     PyIsOdd.append( '    print a,"IsOdd (GraphSwitch1)"      ' )
     PyIsOdd.append( '    sleep( 1 )   ' )
     PyIsOdd.append( '    return a     ' )
-    IsOdd = GraphSwitch1.INode( 'IsOdd' , PyIsOdd )
+    IsOdd = GraphSwitch1_3.INode( 'IsOdd' , PyIsOdd )
     IsOdd.SetName( 'IsOdd' )
     IsOdd.SetAuthor( '' )
     IsOdd.SetComment( 'Python function' )
-    IsOdd.Coords( 389 , 65 )
+    IsOdd.Coords( 408 , 34 )
     IIsOdda = IsOdd.InPort( 'a' , 'long' )
     IIsOddGate = IsOdd.GetInPort( 'Gate' )
     OIsOdda = IsOdd.OutPort( 'a' , 'long' )
@@ -45,11 +45,11 @@ def DefGraphSwitch1() :
     PyNextInitLoop.append( 'def NextLoop(Index,Min,Max) :     ' )
     PyNextInitLoop.append( '	Index = Index + 1     ' )
     PyNextInitLoop.append( '	return Index,Min,Max     ' )
-    InitLoop,EndOfInitLoop = GraphSwitch1.LNode( 'InitLoop' , PyInitLoop , 'MoreLoop' , PyMoreInitLoop , 'NextLoop' , PyNextInitLoop )
+    InitLoop,EndOfInitLoop = GraphSwitch1_3.LNode( 'InitLoop' , PyInitLoop , 'MoreLoop' , PyMoreInitLoop , 'NextLoop' , PyNextInitLoop )
     EndOfInitLoop.SetName( 'EndOfInitLoop' )
     EndOfInitLoop.SetAuthor( '' )
     EndOfInitLoop.SetComment( 'Compute Node' )
-    EndOfInitLoop.Coords( 768 , 126 )
+    EndOfInitLoop.Coords( 862 , 156 )
     PyEndOfInitLoop = []
     EndOfInitLoop.SetPyFunction( '' , PyEndOfInitLoop )
     IInitLoopDoLoop = InitLoop.GetInPort( 'DoLoop' )
@@ -61,6 +61,7 @@ def DefGraphSwitch1() :
     OInitLoopIndex = InitLoop.GetOutPort( 'Index' )
     OInitLoopMin = InitLoop.GetOutPort( 'Min' )
     OInitLoopMax = InitLoop.GetOutPort( 'Max' )
+    OInitLoopGate = InitLoop.GetOutPort( 'Gate' )
     IEndOfInitLoopDoLoop = EndOfInitLoop.GetInPort( 'DoLoop' )
     IEndOfInitLoopIndex = EndOfInitLoop.GetInPort( 'Index' )
     IEndOfInitLoopMin = EndOfInitLoop.GetInPort( 'Min' )
@@ -83,11 +84,11 @@ def DefGraphSwitch1() :
     PySwitch.append( '    if ( a & 1 ) == 0 :  ' )
     PySwitch.append( '        sleep(1)  ' )
     PySwitch.append( '    return a & 1,1-(a&1),a    ' )
-    Switch,EndOfSwitch = GraphSwitch1.SNode( 'Switch' , PySwitch )
+    Switch,EndOfSwitch = GraphSwitch1_3.SNode( 'Switch' , PySwitch )
     EndOfSwitch.SetName( 'EndOfSwitch' )
     EndOfSwitch.SetAuthor( '' )
     EndOfSwitch.SetComment( 'Compute Node' )
-    EndOfSwitch.Coords( 587 , 126 )
+    EndOfSwitch.Coords( 640 , 155 )
     PyEndOfSwitch = []
     EndOfSwitch.SetPyFunction( '' , PyEndOfSwitch )
     IEndOfSwitcha = EndOfSwitch.InPort( 'a' , 'long' )
@@ -106,29 +107,23 @@ def DefGraphSwitch1() :
     OSwitchDefault = Switch.GetOutPort( 'Default' )
     
     # Creation of Links
-    LIsOddaEndOfSwitcha = GraphSwitch1.Link( OIsOdda , IEndOfSwitcha )
-    LIsOddaEndOfSwitcha.AddCoord( 1 , 571 , 158 )
-    LIsOddaEndOfSwitcha.AddCoord( 2 , 571 , 136 )
+    LIsOddaEndOfSwitcha = GraphSwitch1_3.Link( OIsOdda , IEndOfSwitcha )
     
-    LInitLoopIndexSwitcha = GraphSwitch1.Link( OInitLoopIndex , ISwitcha )
+    LInitLoopIndexSwitcha = GraphSwitch1_3.Link( OInitLoopIndex , ISwitcha )
     
-    LInitLoopMinEndOfInitLoopMin = GraphSwitch1.Link( OInitLoopMin , IEndOfInitLoopMin )
+    LInitLoopMinEndOfInitLoopMin = GraphSwitch1_3.Link( OInitLoopMin , IEndOfInitLoopMin )
     
-    LInitLoopMaxEndOfInitLoopMax = GraphSwitch1.Link( OInitLoopMax , IEndOfInitLoopMax )
+    LInitLoopMaxEndOfInitLoopMax = GraphSwitch1_3.Link( OInitLoopMax , IEndOfInitLoopMax )
     
-    LSwitchOddIsOddGate = GraphSwitch1.Link( OSwitchOdd , IIsOddGate )
+    LSwitchOddIsOddGate = GraphSwitch1_3.Link( OSwitchOdd , IIsOddGate )
     
-    LSwitchEvenEndOfSwitchDefault = GraphSwitch1.Link( OSwitchEven , IEndOfSwitchDefault )
-    
-    LSwitchaIsOdda = GraphSwitch1.Link( OSwitcha , IIsOdda )
-    LSwitchaIsOdda.AddCoord( 1 , 375 , 136 )
+    LSwitchaIsOdda = GraphSwitch1_3.Link( OSwitcha , IIsOdda )
+    LSwitchaIsOdda.AddCoord( 1 , 375 , 105 )
     LSwitchaIsOdda.AddCoord( 2 , 375 , 201 )
     
-    LSwitchaEndOfSwitcha = GraphSwitch1.Link( OSwitcha , IEndOfSwitcha )
-    LSwitchaEndOfSwitcha.AddCoord( 1 , 571 , 161 )
-    LSwitchaEndOfSwitcha.AddCoord( 2 , 570 , 221 )
+    LSwitchDefaultEndOfSwitchDefault = GraphSwitch1_3.Link( OSwitchDefault , IEndOfSwitchDefault )
     
-    LEndOfSwitchaEndOfInitLoopIndex = GraphSwitch1.Link( OEndOfSwitcha , IEndOfInitLoopIndex )
+    LEndOfSwitchaEndOfInitLoopIndex = GraphSwitch1_3.Link( OEndOfSwitcha , IEndOfInitLoopIndex )
     
     # Input datas
     IInitLoopIndex.Input( 0 )
@@ -139,7 +134,8 @@ def DefGraphSwitch1() :
     #OEndOfInitLoopIndex = EndOfInitLoop.GetOutPort( 'Index' )
     #OEndOfInitLoopMin = EndOfInitLoop.GetOutPort( 'Min' )
     #OEndOfInitLoopMax = EndOfInitLoop.GetOutPort( 'Max' )
-    return GraphSwitch1
+    #OSwitchEven = Switch.GetOutPort( 'Even' )
+    return GraphSwitch1_3
 
 
-GraphSwitch1 = DefGraphSwitch1()
+GraphSwitch1_3 = DefGraphSwitch1_3()

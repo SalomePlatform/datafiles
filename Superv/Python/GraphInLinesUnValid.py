@@ -70,11 +70,11 @@ Adda.AddCoord( 2 , 7 , 332 )
 Adda.AddCoord( 3 , 645 , 334 )
 Adda.AddCoord( 4 , 645 , 204 )
 
-statvalid = GraphInLinesUnValid.IsValid()
-if statvalid != 0 :
-    print "ERROR : GraphInLinesUnValid should not be valid"
+statexec = GraphInLinesUnValid.IsExecutable()
+if statexec != 0 :
+    print "ERROR : GraphInLinesUnValid should not be executable"
 else :
-    print "Ok : GraphInLinesUnValid is not valid"
+    print "Ok : GraphInLinesUnValid is not executable"
 
 # Creation of Output variables
 statrun = GraphInLinesUnValid.Run()

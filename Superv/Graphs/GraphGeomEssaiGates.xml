@@ -5,11 +5,11 @@
    <node>
     <component-name>?</component-name>
     <interface-name>?</interface-name>
-    <node-name>aNewDataFlow_1</node-name>
+    <node-name>aNewDataFlow</node-name>
     <kind>1</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>aNewDataFlow_1</service-name>
+     <service-name>aNewDataFlow</service-name>
      <inParameter-list>
       <inParameter>
        <inParameter-type>long</inParameter-type>
@@ -361,18 +361,18 @@
   </link-list>
   <data-list>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>SetStudyID__theStudyID</fromserviceparameter-name>
     <tonode-name>SetStudyID</tonode-name>
     <toserviceparameter-name>theStudyID</toserviceparameter-name>
     <data-value>
      <value-type>3</value-type>
-     <value>2</value>
+     <value>1</value>
     </data-value>
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>MakeSphere__theX</fromserviceparameter-name>
     <tonode-name>MakeSphere</tonode-name>
     <toserviceparameter-name>theX</toserviceparameter-name>
@@ -383,7 +383,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>MakeSphere__theY</fromserviceparameter-name>
     <tonode-name>MakeSphere</tonode-name>
     <toserviceparameter-name>theY</toserviceparameter-name>
@@ -394,7 +394,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>MakeSphere__theZ</fromserviceparameter-name>
     <tonode-name>MakeSphere</tonode-name>
     <toserviceparameter-name>theZ</toserviceparameter-name>
@@ -405,7 +405,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>MakeSphere__theRadius</fromserviceparameter-name>
     <tonode-name>MakeSphere</tonode-name>
     <toserviceparameter-name>theRadius</toserviceparameter-name>
@@ -416,7 +416,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>TranslateDXDYDZ__theDX</fromserviceparameter-name>
     <tonode-name>TranslateDXDYDZ</tonode-name>
     <toserviceparameter-name>theDX</toserviceparameter-name>
@@ -427,7 +427,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>TranslateDXDYDZ__theDY</fromserviceparameter-name>
     <tonode-name>TranslateDXDYDZ</tonode-name>
     <toserviceparameter-name>theDY</toserviceparameter-name>
@@ -438,7 +438,7 @@
     <coord-list/>
    </data>
    <data>
-    <fromnode-name>aNewDataFlow_1</fromnode-name>
+    <fromnode-name>aNewDataFlow</fromnode-name>
     <fromserviceparameter-name>TranslateDXDYDZ__theDZ</fromserviceparameter-name>
     <tonode-name>TranslateDXDYDZ</tonode-name>
     <toserviceparameter-name>theDZ</toserviceparameter-name>

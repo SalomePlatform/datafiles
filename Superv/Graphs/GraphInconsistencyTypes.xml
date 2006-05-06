@@ -1,0 +1,114 @@
+<!DOCTYPE SuperGraph>
+<supergraph>
+ <dataflow>
+  <info-list>
+   <node>
+    <component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>aNewDataFlow_4</node-name>
+    <kind>1</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+     <service-name>aNewDataFlow_4</service-name>
+     <inParameter-list>
+      <inParameter>
+       <inParameter-type>double</inParameter-type>
+       <inParameter-name>MulNode__a</inParameter-name>
+      </inParameter>
+      <inParameter>
+       <inParameter-type>double</inParameter-type>
+       <inParameter-name>MulNode__b</inParameter-name>
+      </inParameter>
+     </inParameter-list>
+     <outParameter-list>
+      <outParameter>
+       <outParameter-type>string</outParameter-type>
+       <outParameter-name>MulNode__c</outParameter-name>
+      </outParameter>
+     </outParameter-list>
+    </service>
+    <DataStream-list/>
+    <PyFunction-list/>
+    <creation-date>14/4/2006 - 15:16:9</creation-date>
+    <lastmodification-date>14/4/2006 - 15:16:12</lastmodification-date>
+    <editor-release>3.0</editor-release>
+    <author>?</author>
+    <container>?</container>
+    <comment>?</comment>
+    <x-position>0</x-position>
+    <y-position>0</y-position>
+   </node>
+  </info-list>
+  <node-list>
+   <node>
+    <component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>MulNode</node-name>
+    <kind>3</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+     <service-name>MulNode</service-name>
+     <inParameter-list>
+      <inParameter>
+       <inParameter-type>double</inParameter-type>
+       <inParameter-name>a</inParameter-name>
+      </inParameter>
+      <inParameter>
+       <inParameter-type>double</inParameter-type>
+       <inParameter-name>b</inParameter-name>
+      </inParameter>
+     </inParameter-list>
+     <outParameter-list>
+      <outParameter>
+       <outParameter-type>string</outParameter-type>
+       <outParameter-name>c</outParameter-name>
+      </outParameter>
+     </outParameter-list>
+    </service>
+    <DataStream-list/>
+    <PyFunction-list>
+     <PyFunction>
+      <FuncName>MulNode</FuncName>
+      <PyFunc><![CDATA[def MulNode(a,b): ]]></PyFunc>
+      <PyFunc><![CDATA[    c = a*b ]]></PyFunc>
+      <PyFunc><![CDATA[    return c ]]></PyFunc>
+     </PyFunction>
+    </PyFunction-list>
+    <creation-date>14/4/2006 - 15:16:12</creation-date>
+    <lastmodification-date>14/4/2006 - 15:16:12</lastmodification-date>
+    <editor-release>3.0</editor-release>
+    <author>?</author>
+    <container>?</container>
+    <comment>Compute Node</comment>
+    <x-position>0</x-position>
+    <y-position>0</y-position>
+   </node>
+  </node-list>
+  <link-list/>
+  <data-list>
+   <data>
+    <fromnode-name>aNewDataFlow_4</fromnode-name>
+    <fromserviceparameter-name>MulNode__a</fromserviceparameter-name>
+    <tonode-name>MulNode</tonode-name>
+    <toserviceparameter-name>a</toserviceparameter-name>
+    <data-value>
+     <value-type>7</value-type>
+     <value>10.5</value>
+    </data-value>
+    <coord-list/>
+   </data>
+   <data>
+    <fromnode-name>aNewDataFlow_4</fromnode-name>
+    <fromserviceparameter-name>MulNode__b</fromserviceparameter-name>
+    <tonode-name>MulNode</tonode-name>
+    <toserviceparameter-name>b</toserviceparameter-name>
+    <data-value>
+     <value-type>7</value-type>
+     <value>2</value>
+    </data-value>
+    <coord-list/>
+   </data>
+  </data-list>
+ </dataflow>
+</supergraph>
+

@@ -1,0 +1,113 @@
+<!DOCTYPE SuperGraph>
+<supergraph>
+ <dataflow>
+  <info-list>
+   <node>
+    <component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>aNewDataFlow_2</node-name>
+    <kind>1</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+     <service-name>aNewDataFlow_2</service-name>
+     <inParameter-list>
+      <inParameter>
+       <inParameter-type>boolean</inParameter-type>
+       <inParameter-name>ErrorNode__a</inParameter-name>
+      </inParameter>
+      <inParameter>
+       <inParameter-type>boolean</inParameter-type>
+       <inParameter-name>ErrorNode__b</inParameter-name>
+      </inParameter>
+     </inParameter-list>
+     <outParameter-list>
+      <outParameter>
+       <outParameter-type>boolean</outParameter-type>
+       <outParameter-name>ErrorNode__c</outParameter-name>
+      </outParameter>
+     </outParameter-list>
+    </service>
+    <DataStream-list/>
+    <PyFunction-list/>
+    <creation-date>14/4/2006 - 14:55:17</creation-date>
+    <lastmodification-date>14/4/2006 - 15:0:48</lastmodification-date>
+    <editor-release>3.0</editor-release>
+    <author>?</author>
+    <container>?</container>
+    <comment>?</comment>
+    <x-position>0</x-position>
+    <y-position>0</y-position>
+   </node>
+  </info-list>
+  <node-list>
+   <node>
+    <component-name>?</component-name>
+    <interface-name>?</interface-name>
+    <node-name>ErrorNode</node-name>
+    <kind>3</kind>
+    <coupled-node>?</coupled-node>
+    <service>
+     <service-name>ErrorNode</service-name>
+     <inParameter-list>
+      <inParameter>
+       <inParameter-type>boolean</inParameter-type>
+       <inParameter-name>a</inParameter-name>
+      </inParameter>
+      <inParameter>
+       <inParameter-type>boolean</inParameter-type>
+       <inParameter-name>b</inParameter-name>
+      </inParameter>
+     </inParameter-list>
+     <outParameter-list>
+      <outParameter>
+       <outParameter-type>boolean</outParameter-type>
+       <outParameter-name>c</outParameter-name>
+      </outParameter>
+     </outParameter-list>
+    </service>
+    <DataStream-list/>
+    <PyFunction-list>
+     <PyFunction>
+      <FuncName>ErrorNode</FuncName>
+      <PyFunc><![CDATA[def ErrorNode(a,b) ]]></PyFunc>
+      <PyFunc><![CDATA[  return a&b ]]></PyFunc>
+     </PyFunction>
+    </PyFunction-list>
+    <creation-date>14/4/2006 - 15:0:48</creation-date>
+    <lastmodification-date>14/4/2006 - 15:0:48</lastmodification-date>
+    <editor-release>3.0</editor-release>
+    <author>?</author>
+    <container>?</container>
+    <comment>Compute Node</comment>
+    <x-position>0</x-position>
+    <y-position>0</y-position>
+   </node>
+  </node-list>
+  <link-list/>
+  <data-list>
+   <data>
+    <fromnode-name>aNewDataFlow_2</fromnode-name>
+    <fromserviceparameter-name>ErrorNode__a</fromserviceparameter-name>
+    <tonode-name>ErrorNode</tonode-name>
+    <toserviceparameter-name>a</toserviceparameter-name>
+    <data-value>
+     <value-type>3</value-type>
+     <value>1</value>
+    </data-value>
+    <coord-list/>
+   </data>
+   <data>
+    <fromnode-name>aNewDataFlow_2</fromnode-name>
+    <fromserviceparameter-name>ErrorNode__b</fromserviceparameter-name>
+    <tonode-name>ErrorNode</tonode-name>
+    <toserviceparameter-name>b</toserviceparameter-name>
+    <data-value>
+     <value-type>3</value-type>
+     <value>0</value>
+    </data-value>
+    <coord-list/>
+   </data>
+  </data-list>
+ </dataflow>
+</supergraph>
+

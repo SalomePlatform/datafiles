@@ -1,5 +1,7 @@
 from SuperV import *
 
+import sys
+
 GraphErrMsgs = Graph( "GraphErrMsgs" )
 
 anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/SyrStruct.xml'

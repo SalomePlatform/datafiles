@@ -686,7 +686,8 @@ if RunOk == 0 :
 GraphSyrControlAveValid.DoneW()
 
 Messages = GraphSyrControlAveValid.Messages()
-if Messages != "" :
+State = GraphSyrControlAveValid.State()
+if State != SUPERV.DoneState:
     print "Error GraphSyrControlAveValid has Messages :"
     print Messages
     sys.exit(1)
@@ -1103,8 +1104,8 @@ anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/GraphSwitchManyCases.xml'
 GraphSwitchManyCases.Import( anXmlFile )
 
 RunOk = GraphSwitchManyCases.Run()
-if RunOk != 0 :
-    print "Error : Success call to Run"
+if RunOk == 0:
+    print "Error : UnSuccess call to Run"
     print "GraphSwitchManyCases test failed"
     sys.exit(1)
 

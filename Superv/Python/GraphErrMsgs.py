@@ -661,8 +661,9 @@ if RunOk == 0 :
 
 GraphSyrControlAve.DoneW()
 
-Messages = GraphSyrControlAve.Messages()
-if Messages != "" :
+State = GraphSyrControlAve.State()
+if State != SUPERV.DoneState:
+    Messages = GraphSyrControlAve.Messages()
     print "Error GraphSyrControlAve has Messages :"
     print Messages
     sys.exit(1)
@@ -710,8 +711,9 @@ if RunOk == 0 :
 
 GraphSyrControlAveExecutable.DoneW()
 
-Messages = GraphSyrControlAveExecutable.Messages()
-if Messages != "" :
+State = GraphSyrControlAveExecutable.State()
+if State != SUPERV.DoneState:
+    Messages = GraphSyrControlAveExecutable.Messages()
     print "Error GraphSyrControlAveExecutable has Messages :"
     print Messages
     sys.exit(1)
@@ -748,7 +750,7 @@ anXmlFile = os.getenv('DATA_DIR') + '/Superv/Graphs/GraphSyrControlAveNOTValid1.
 GraphSyrControlAveNOTValid1.Import( anXmlFile )
 
 RunOk = GraphSyrControlAveNOTValid1.Run()
-if RunOk == 0 :
+if RunOk != 0 :
     print "Error : UnSuccess call to Run"
     print "GraphSyrControlAveNOTValid1 test failed"
     sys.exit(1)
@@ -757,6 +759,7 @@ GraphSyrControlAveNOTValid1.DoneW()
 
 print "GraphSyrControlAveNOTValid1 Errors Messages :"
 print GraphSyrControlAveNOTValid1.Messages()
+
 
 
 from SuperV import *
@@ -1228,10 +1231,3 @@ GraphLoopSwitchGatesDefault.DoneW()
 
 print "GraphLoopSwitchGatesDefault Errors Messages :"
 print GraphLoopSwitchGatesDefault.Messages()
-
-
-
-
-
-sys.exit(0)
-

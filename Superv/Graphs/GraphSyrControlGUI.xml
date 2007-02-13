@@ -1,312 +1,250 @@
 <!DOCTYPE SuperGraph>
 <supergraph>
- <dataflow>
-  <info-list>
-   <node>
-    <component-name>?</component-name>
+<dataflow>
+<info-list>
+<node>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>GraphSyrControlGUI_2</node-name>
     <kind>1</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>GraphSyrControlGUI_2</service-name>
+<service-name>GraphSyrControlGUI_2</service-name>
      <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>label_begin__NB</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>label_begin__NB</inParameter-name>
-      </inParameter>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>label_begin__KB</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>label_begin__KB</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>label_test__Finished</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>label_test__Finished</outParameter-name>
-      </outParameter>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>label_test__Incr</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>label_test__Incr</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
     <creation-date>11/3/2003 - 18:28:48</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <lastmodification-date>20/1/2005 - 13:18:12</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>JR</author>
     <container>?</container>
     <comment>Syracuse algorithm</comment>
     <x-position>0</x-position>
-    <y-position>0</y-position>
-   </node>
-  </info-list>
+    <y-position>0</y-position>   </node>  </info-list>
   <node-list>
-   <node>
-    <component-name>SyrComponent</component-name>
+<node>
+<component-name>SyrComponent</component-name>
     <interface-name>SyrComponent</interface-name>
     <node-name>test_ISEVEN</node-name>
     <kind>0</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>C_ISEVEN</service-name>
+<service-name>C_ISEVEN</service-name>
      <inParameter-list>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>anInteger</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>anInteger</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>BoolEven</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>BoolEven</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>localhost/FactoryServer</container>
     <comment>C_ISEVEN from SyrComponent</comment>
     <x-position>288</x-position>
-    <y-position>337</y-position>
-   </node>
+    <y-position>337</y-position>   </node>
    <node>
-    <component-name>SyrComponent</component-name>
+<component-name>SyrComponent</component-name>
     <interface-name>SyrComponent</interface-name>
     <node-name>test_ISONE</node-name>
     <kind>0</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>C_ISONE</service-name>
+<service-name>C_ISONE</service-name>
      <inParameter-list>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>anInteger</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>anInteger</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>BoolOne</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>BoolOne</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>localhost/FactoryServer</container>
     <comment>C_ISONE from SyrComponent</comment>
     <x-position>293</x-position>
-    <y-position>130</y-position>
-   </node>
+    <y-position>130</y-position>   </node>
    <node>
-    <component-name>SyrComponent</component-name>
+<component-name>SyrComponent</component-name>
     <interface-name>SyrComponent</interface-name>
     <node-name>m3p1</node-name>
     <kind>0</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>C_M3P1</service-name>
+<service-name>C_M3P1</service-name>
      <inParameter-list>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>anOddInteger</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>anOddInteger</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>anEvenInteger</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>anEvenInteger</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>localhost/FactoryServer</container>
     <comment>C_M3P1 from SyrComponent</comment>
     <x-position>761</x-position>
-    <y-position>19</y-position>
-   </node>
+    <y-position>19</y-position>   </node>
    <node>
-    <component-name>SyrComponent</component-name>
+<component-name>SyrComponent</component-name>
     <interface-name>SyrComponent</interface-name>
     <node-name>div2</node-name>
     <kind>0</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>C_DIV2</service-name>
+<service-name>C_DIV2</service-name>
      <inParameter-list>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>anEvenInteger</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>anEvenInteger</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>anInteger</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>anInteger</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>localhost/FactoryServer</container>
     <comment>C_DIV2 from SyrComponent</comment>
     <x-position>770</x-position>
-    <y-position>384</y-position>
-   </node>
+    <y-position>384</y-position>   </node>
    <node>
-    <component-name>SyrComponent</component-name>
+<component-name>SyrComponent</component-name>
     <interface-name>SyrComponent</interface-name>
     <node-name>incr</node-name>
     <kind>0</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>C_INCR</service-name>
+<service-name>C_INCR</service-name>
      <inParameter-list>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>aCount</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>aCount</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>aNewCount</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>aNewCount</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list/>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>localhost/FactoryServer</container>
     <comment>C_INCR from SyrComponent</comment>
     <x-position>764</x-position>
-    <y-position>179</y-position>
-   </node>
+    <y-position>179</y-position>   </node>
    <node>
-    <component-name>?</component-name>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>label_begin</node-name>
     <kind>3</kind>
     <coupled-node>?</coupled-node>
     <service>
-     <service-name>label_begin</service-name>
+<service-name>label_begin</service-name>
      <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>NB</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>NB</inParameter-name>
-      </inParameter>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>KB</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>KB</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>NT</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>NT</outParameter-name>
-      </outParameter>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>KT</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>KT</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list>
-     <PyFunction>
-      <FuncName>label_begin</FuncName>
+<PyFunction>
+<FuncName>label_begin</FuncName>
       <PyFunc><![CDATA[def label_begin( NB , KB ) :]]></PyFunc>
-      <PyFunc><![CDATA[    return NB,KB]]></PyFunc>
-     </PyFunction>
-    </PyFunction-list>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+      <PyFunc><![CDATA[    return NB,KB]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>?</container>
     <comment>Python function</comment>
     <x-position>58</x-position>
-    <y-position>189</y-position>
-   </node>
+    <y-position>189</y-position>   </node>
    <node>
-    <component-name>?</component-name>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>label_test</node-name>
     <kind>6</kind>
     <coupled-node>EndL_OneEven</coupled-node>
     <service>
-     <service-name>label_test</service-name>
+<service-name>label_test</service-name>
      <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>ValOne</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>ValOne</inParameter-name>
-      </inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>ValEven</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>ValEven</inParameter-name>
-      </inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>NT</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>NT</inParameter-name>
-      </inParameter>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>KT</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>KT</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>Finished</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>Finished</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>Incr</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>Incr</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>Even</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>Even</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>Odd</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>Odd</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>N</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>N</outParameter-name>
-      </outParameter>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>K</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>K</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list>
-     <PyFunction>
-      <FuncName>L_OneEven</FuncName>
+<PyFunction>
+<FuncName>L_OneEven</FuncName>
       <PyFunc><![CDATA[def L_OneEven( ValOne , ValEven , NT , KT ):]]></PyFunc>
       <PyFunc><![CDATA[    Finished = ValOne]]></PyFunc>
       <PyFunc><![CDATA[    if Finished == 0 :]]></PyFunc>
@@ -321,448 +259,337 @@
       <PyFunc><![CDATA[        Even = 0]]></PyFunc>
       <PyFunc><![CDATA[        Odd = 0]]></PyFunc>
       <PyFunc><![CDATA[    Even = ValEven]]></PyFunc>
-      <PyFunc><![CDATA[    return Finished,Incr,Even,Odd,NT,KT]]></PyFunc>
-     </PyFunction>
-    </PyFunction-list>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+      <PyFunc><![CDATA[    return Finished,Incr,Even,Odd,NT,KT]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>?</container>
     <comment>Compute Node</comment>
-    <x-position>515</x-position>
-    <y-position>190</y-position>
-   </node>
+    <x-position>516</x-position>
+    <y-position>175</y-position>   </node>
    <node>
-    <component-name>?</component-name>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>EndL_OneEven</node-name>
     <kind>7</kind>
     <coupled-node>label_test</coupled-node>
     <service>
-     <service-name>EndL_OneEven</service-name>
+<service-name>EndL_OneEven</service-name>
      <inParameter-list/>
-     <outParameter-list/>
-    </service>
+     <outParameter-list/>    </service>
     <DataStream-list/>
     <PyFunction-list>
-     <PyFunction>
-      <FuncName>?</FuncName>
-      <PyFunc><![CDATA[?]]></PyFunc>
-     </PyFunction>
-    </PyFunction-list>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+<PyFunction>
+<FuncName>?</FuncName>
+      <PyFunc><![CDATA[?]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>?</container>
     <comment>Compute Node</comment>
-    <x-position>1069</x-position>
-    <y-position>310</y-position>
-   </node>
+    <x-position>1068</x-position>
+    <y-position>258</y-position>   </node>
    <node>
-    <component-name>?</component-name>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>control_m3p1</node-name>
     <kind>8</kind>
     <coupled-node>label_test</coupled-node>
     <service>
-     <service-name>control_m3p1</service-name>
+<service-name>control_m3p1</service-name>
      <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>N</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>N</inParameter-name>
-      </inParameter>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>K</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>K</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>ValOne</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>ValOne</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>ValEven</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>ValEven</outParameter-name>
-      </outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>NT</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>NT</outParameter-name>
-      </outParameter>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>KT</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>KT</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list>
-     <PyFunction>
-      <FuncName>C_NotOneIsEven</FuncName>
+<PyFunction>
+<FuncName>C_NotOneIsEven</FuncName>
       <PyFunc><![CDATA[def C_NotOneIsEven( N , K ):]]></PyFunc>
-      <PyFunc><![CDATA[    return 0,1,N,K]]></PyFunc>
-     </PyFunction>
-    </PyFunction-list>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+      <PyFunc><![CDATA[    return 0,1,N,K]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>?</container>
     <comment>Compute Node</comment>
-    <x-position>973</x-position>
-    <y-position>59</y-position>
-   </node>
+    <x-position>972</x-position>
+    <y-position>64</y-position>   </node>
    <node>
-    <component-name>?</component-name>
+<component-name>?</component-name>
     <interface-name>?</interface-name>
     <node-name>control_div2</node-name>
     <kind>8</kind>
     <coupled-node>label_begin</coupled-node>
     <service>
-     <service-name>control_div2</service-name>
+<service-name>control_div2</service-name>
      <inParameter-list>
+<inParameter>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>N</inParameter-name>      </inParameter>
       <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>N</inParameter-name>
-      </inParameter>
-      <inParameter>
-       <inParameter-type>long</inParameter-type>
-       <inParameter-name>K</inParameter-name>
-      </inParameter>
-     </inParameter-list>
+<inParameter-type>long</inParameter-type>
+       <inParameter-name>K</inParameter-name>      </inParameter>     </inParameter-list>
      <outParameter-list>
+<outParameter>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>NB</outParameter-name>      </outParameter>
       <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>NB</outParameter-name>
-      </outParameter>
-      <outParameter>
-       <outParameter-type>long</outParameter-type>
-       <outParameter-name>KB</outParameter-name>
-      </outParameter>
-     </outParameter-list>
-    </service>
+<outParameter-type>long</outParameter-type>
+       <outParameter-name>KB</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list>
-     <PyFunction>
-      <FuncName>control_div2</FuncName>
+<PyFunction>
+<FuncName>control_div2</FuncName>
       <PyFunc><![CDATA[def control_div2( N , K ) :]]></PyFunc>
-      <PyFunc><![CDATA[    return N,K]]></PyFunc>
-     </PyFunction>
-    </PyFunction-list>
-    <creation-date>1/2/2007 - 10:25:28</creation-date>
-    <lastmodification-date>1/2/2007 - 10:25:28</lastmodification-date>
+      <PyFunc><![CDATA[    return N,K]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>20/1/2005 - 13:17:57</creation-date>
+    <lastmodification-date>20/1/2005 - 13:17:57</lastmodification-date>
     <editor-release>1.04</editor-release>
     <author>?</author>
     <container>?</container>
     <comment>Compute Node</comment>
-    <x-position>973</x-position>
-    <y-position>424</y-position>
-   </node>
-  </node-list>
+    <x-position>972</x-position>
+    <y-position>430</y-position>   </node>  </node-list>
   <link-list>
-   <link>
-    <fromnode-name>test_ISEVEN</fromnode-name>
+<link>
+<fromnode-name>test_ISEVEN</fromnode-name>
     <fromserviceparameter-name>BoolEven</fromserviceparameter-name>
     <tonode-name>label_test</tonode-name>
     <toserviceparameter-name>ValEven</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>493</x>
+      <y>238</y>     </coord>
      <coord>
-      <x>493</x>
-      <y>241</y>
-     </coord>
-     <coord>
-      <x>492</x>
-      <y>405</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>493</x>
+      <y>418</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>test_ISONE</fromnode-name>
+<fromnode-name>test_ISONE</fromnode-name>
     <fromserviceparameter-name>BoolOne</fromserviceparameter-name>
     <tonode-name>label_test</tonode-name>
     <toserviceparameter-name>ValOne</toserviceparameter-name>
-    <coord-list>
-     <coord>
-      <x>476</x>
-      <y>222</y>
-     </coord>
-     <coord>
-      <x>476</x>
-      <y>202</y>
-     </coord>
-    </coord-list>
-   </link>
+    <coord-list/>   </link>
    <link>
-    <fromnode-name>m3p1</fromnode-name>
+<fromnode-name>m3p1</fromnode-name>
     <fromserviceparameter-name>anEvenInteger</fromserviceparameter-name>
     <tonode-name>control_m3p1</tonode-name>
     <toserviceparameter-name>N</toserviceparameter-name>
-    <coord-list/>
-   </link>
+    <coord-list/>   </link>
    <link>
-    <fromnode-name>div2</fromnode-name>
+<fromnode-name>div2</fromnode-name>
     <fromserviceparameter-name>anInteger</fromserviceparameter-name>
     <tonode-name>control_div2</tonode-name>
     <toserviceparameter-name>N</toserviceparameter-name>
-    <coord-list/>
-   </link>
+    <coord-list/>   </link>
    <link>
-    <fromnode-name>incr</fromnode-name>
+<fromnode-name>incr</fromnode-name>
     <fromserviceparameter-name>aNewCount</fromserviceparameter-name>
     <tonode-name>control_div2</tonode-name>
     <toserviceparameter-name>K</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>954</x>
+      <y>494</y>     </coord>
      <coord>
-      <x>954</x>
-      <y>475</y>
-     </coord>
-     <coord>
-      <x>953</x>
-      <y>251</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>954</x>
+      <y>259</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>incr</fromnode-name>
+<fromnode-name>incr</fromnode-name>
     <fromserviceparameter-name>aNewCount</fromserviceparameter-name>
     <tonode-name>control_m3p1</tonode-name>
     <toserviceparameter-name>K</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>955</x>
+      <y>128</y>     </coord>
      <coord>
-      <x>955</x>
-      <y>110</y>
-     </coord>
-     <coord>
-      <x>953</x>
-      <y>250</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>954</x>
+      <y>258</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_begin</fromnode-name>
+<fromnode-name>label_begin</fromnode-name>
     <fromserviceparameter-name>NT</fromserviceparameter-name>
     <tonode-name>test_ISONE</tonode-name>
     <toserviceparameter-name>anInteger</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>275</x>
+      <y>211</y>     </coord>
      <coord>
-      <x>275</x>
-      <y>201</y>
-     </coord>
-     <coord>
-      <x>275</x>
-      <y>260</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>275</x>
+      <y>270</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_begin</fromnode-name>
+<fromnode-name>label_begin</fromnode-name>
     <fromserviceparameter-name>NT</fromserviceparameter-name>
     <tonode-name>label_test</tonode-name>
     <toserviceparameter-name>NT</toserviceparameter-name>
-    <coord-list/>
-   </link>
+    <coord-list/>   </link>
    <link>
-    <fromnode-name>label_begin</fromnode-name>
+<fromnode-name>label_begin</fromnode-name>
     <fromserviceparameter-name>NT</fromserviceparameter-name>
     <tonode-name>test_ISEVEN</tonode-name>
     <toserviceparameter-name>anInteger</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>274</x>
+      <y>417</y>     </coord>
      <coord>
-      <x>275</x>
-      <y>408</y>
-     </coord>
-     <coord>
-      <x>275</x>
-      <y>261</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>275</x>
+      <y>270</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_begin</fromnode-name>
+<fromnode-name>label_begin</fromnode-name>
     <fromserviceparameter-name>KT</fromserviceparameter-name>
     <tonode-name>label_test</tonode-name>
     <toserviceparameter-name>KT</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>476</x>
+      <y>294</y>     </coord>
      <coord>
-      <x>476</x>
-      <y>282</y>
-     </coord>
+<x>475</x>
+      <y>515</y>     </coord>
      <coord>
-      <x>475</x>
-      <y>515</y>
-     </coord>
+<x>260</x>
+      <y>515</y>     </coord>
      <coord>
-      <x>260</x>
-      <y>515</y>
-     </coord>
-     <coord>
-      <x>260</x>
-      <y>280</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>260</x>
+      <y>298</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>Even</fromserviceparameter-name>
     <tonode-name>div2</tonode-name>
     <toserviceparameter-name>Gate</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>724</x>
+      <y>498</y>     </coord>
      <coord>
-      <x>722</x>
-      <y>480</y>
-     </coord>
-     <coord>
-      <x>722</x>
-      <y>261</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>723</x>
+      <y>268</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>Odd</fromserviceparameter-name>
     <tonode-name>m3p1</tonode-name>
     <toserviceparameter-name>Gate</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>698</x>
+      <y>132</y>     </coord>
      <coord>
-      <x>698</x>
-      <y>114</y>
-     </coord>
-     <coord>
-      <x>698</x>
-      <y>281</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>697</x>
+      <y>297</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>N</fromserviceparameter-name>
     <tonode-name>m3p1</tonode-name>
     <toserviceparameter-name>anOddInteger</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>748</x>
+      <y>100</y>     </coord>
      <coord>
-      <x>745</x>
-      <y>90</y>
-     </coord>
-     <coord>
-      <x>747</x>
-      <y>301</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>747</x>
+      <y>325</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>N</fromserviceparameter-name>
     <tonode-name>div2</tonode-name>
     <toserviceparameter-name>anEvenInteger</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>746</x>
+      <y>463</y>     </coord>
      <coord>
-      <x>746</x>
-      <y>455</y>
-     </coord>
-     <coord>
-      <x>748</x>
-      <y>301</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>747</x>
+      <y>327</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>K</fromserviceparameter-name>
     <tonode-name>incr</tonode-name>
     <toserviceparameter-name>aCount</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>732</x>
+      <y>260</y>     </coord>
      <coord>
-      <x>733</x>
-      <y>250</y>
-     </coord>
-     <coord>
-      <x>734</x>
-      <y>321</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>732</x>
+      <y>354</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>label_test</fromnode-name>
+<fromnode-name>label_test</fromnode-name>
     <fromserviceparameter-name>Default</fromserviceparameter-name>
     <tonode-name>EndL_OneEven</tonode-name>
     <toserviceparameter-name>Default</toserviceparameter-name>
-    <coord-list/>
-   </link>
+    <coord-list/>   </link>
    <link>
-    <fromnode-name>control_m3p1</fromnode-name>
+<fromnode-name>control_m3p1</fromnode-name>
     <fromserviceparameter-name>Gate</fromserviceparameter-name>
     <tonode-name>label_test</tonode-name>
     <toserviceparameter-name>Gate</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>503</x>
+      <y>388</y>     </coord>
      <coord>
-      <x>504</x>
-      <y>344</y>
-     </coord>
+<x>505</x>
+      <y>5</y>     </coord>
      <coord>
-      <x>505</x>
-      <y>5</y>
-     </coord>
+<x>1149</x>
+      <y>5</y>     </coord>
      <coord>
-      <x>1149</x>
-      <y>5</y>
-     </coord>
-     <coord>
-      <x>1150</x>
-      <y>174</y>
-     </coord>
-    </coord-list>
-   </link>
+<x>1150</x>
+      <y>219</y>     </coord>    </coord-list>   </link>
    <link>
-    <fromnode-name>control_div2</fromnode-name>
+<fromnode-name>control_div2</fromnode-name>
     <fromserviceparameter-name>Gate</fromserviceparameter-name>
     <tonode-name>label_begin</tonode-name>
     <toserviceparameter-name>Gate</toserviceparameter-name>
     <coord-list>
+<coord>
+<x>34</x>
+      <y>332</y>     </coord>
      <coord>
-      <x>34</x>
-      <y>304</y>
-     </coord>
+<x>34</x>
+      <y>592</y>     </coord>
      <coord>
-      <x>34</x>
-      <y>592</y>
-     </coord>
+<x>1145</x>
+      <y>586</y>     </coord>
      <coord>
-      <x>1145</x>
-      <y>586</y>
-     </coord>
-     <coord>
-      <x>1145</x>
-      <y>499</y>
-     </coord>
-    </coord-list>
-   </link>
-  </link-list>
+<x>1144</x>
+      <y>527</y>     </coord>    </coord-list>   </link>  </link-list>
   <data-list>
-   <data>
-    <fromnode-name>GraphSyrControlGUI_2</fromnode-name>
+<data>
+<fromnode-name>GraphSyrControlGUI_2</fromnode-name>
     <fromserviceparameter-name>label_begin__NB</fromserviceparameter-name>
     <tonode-name>label_begin</tonode-name>
     <toserviceparameter-name>NB</toserviceparameter-name>
     <data-value>
-     <value-type>3</value-type>
-     <value>7</value>
-    </data-value>
-    <coord-list/>
-   </data>
+<value-type>3</value-type>
+     <value>7</value>    </data-value>
+    <coord-list/>   </data>
    <data>
-    <fromnode-name>GraphSyrControlGUI_2</fromnode-name>
+<fromnode-name>GraphSyrControlGUI_2</fromnode-name>
     <fromserviceparameter-name>label_begin__KB</fromserviceparameter-name>
     <tonode-name>label_begin</tonode-name>
     <toserviceparameter-name>KB</toserviceparameter-name>
     <data-value>
-     <value-type>3</value-type>
-     <value>0</value>
-    </data-value>
-    <coord-list/>
-   </data>
-  </data-list>
- </dataflow>
-</supergraph>
-
+<value-type>3</value-type>
+     <value>0</value>    </data-value>
+    <coord-list/>   </data>  </data-list> </dataflow></supergraph>

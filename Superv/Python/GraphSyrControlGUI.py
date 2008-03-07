@@ -105,7 +105,7 @@ def DefGraphSyrControlGUI_2() :
     EndL_OneEven.SetName( 'EndL_OneEven' )
     EndL_OneEven.SetAuthor( '' )
     EndL_OneEven.SetComment( 'Compute Node' )
-    EndL_OneEven.Coords( 1068 , 258 )
+    EndL_OneEven.Coords( 1069 , 310 )
     PyEndL_OneEven = []
     EndL_OneEven.SetPyFunction( '' , PyEndL_OneEven )
     IEndL_OneEvenDefault = EndL_OneEven.GetInPort( 'Default' )
@@ -113,7 +113,7 @@ def DefGraphSyrControlGUI_2() :
     label_test.SetName( 'label_test' )
     label_test.SetAuthor( '' )
     label_test.SetComment( 'Compute Node' )
-    label_test.Coords( 516 , 175 )
+    label_test.Coords( 515 , 190 )
     Ilabel_testValOne = label_test.InPort( 'ValOne' , 'long' )
     Ilabel_testValEven = label_test.InPort( 'ValEven' , 'long' )
     Ilabel_testNT = label_test.InPort( 'NT' , 'long' )
@@ -135,7 +135,7 @@ def DefGraphSyrControlGUI_2() :
     control_m3p1.SetName( 'control_m3p1' )
     control_m3p1.SetAuthor( '' )
     control_m3p1.SetComment( 'Compute Node' )
-    control_m3p1.Coords( 972 , 64 )
+    control_m3p1.Coords( 973 , 59 )
     Icontrol_m3p1N = control_m3p1.InPort( 'N' , 'long' )
     Icontrol_m3p1K = control_m3p1.InPort( 'K' , 'long' )
     Icontrol_m3p1Gate = control_m3p1.GetInPort( 'Gate' )
@@ -152,7 +152,7 @@ def DefGraphSyrControlGUI_2() :
     control_div2.SetName( 'control_div2' )
     control_div2.SetAuthor( '' )
     control_div2.SetComment( 'Compute Node' )
-    control_div2.Coords( 972 , 430 )
+    control_div2.Coords( 973 , 424 )
     Icontrol_div2N = control_div2.InPort( 'N' , 'long' )
     Icontrol_div2K = control_div2.InPort( 'K' , 'long' )
     Icontrol_div2Gate = control_div2.GetInPort( 'Gate' )
@@ -162,72 +162,74 @@ def DefGraphSyrControlGUI_2() :
     
     # Creation of Links
     Ltest_ISEVENBoolEvenlabel_testValEven = GraphSyrControlGUI_2.Link( Otest_ISEVENBoolEven , Ilabel_testValEven )
-    Ltest_ISEVENBoolEvenlabel_testValEven.AddCoord( 1 , 493 , 238 )
-    Ltest_ISEVENBoolEvenlabel_testValEven.AddCoord( 2 , 493 , 418 )
+    Ltest_ISEVENBoolEvenlabel_testValEven.AddCoord( 1 , 493 , 241 )
+    Ltest_ISEVENBoolEvenlabel_testValEven.AddCoord( 2 , 492 , 405 )
     
     Ltest_ISONEBoolOnelabel_testValOne = GraphSyrControlGUI_2.Link( Otest_ISONEBoolOne , Ilabel_testValOne )
+    Ltest_ISONEBoolOnelabel_testValOne.AddCoord( 1 , 476 , 222 )
+    Ltest_ISONEBoolOnelabel_testValOne.AddCoord( 2 , 476 , 202 )
     
     Lm3p1anEvenIntegercontrol_m3p1N = GraphSyrControlGUI_2.Link( Om3p1anEvenInteger , Icontrol_m3p1N )
     
     Ldiv2anIntegercontrol_div2N = GraphSyrControlGUI_2.Link( Odiv2anInteger , Icontrol_div2N )
     
     LincraNewCountcontrol_div2K = GraphSyrControlGUI_2.Link( OincraNewCount , Icontrol_div2K )
-    LincraNewCountcontrol_div2K.AddCoord( 1 , 954 , 494 )
-    LincraNewCountcontrol_div2K.AddCoord( 2 , 954 , 259 )
+    LincraNewCountcontrol_div2K.AddCoord( 1 , 954 , 475 )
+    LincraNewCountcontrol_div2K.AddCoord( 2 , 953 , 251 )
     
     LincraNewCountcontrol_m3p1K = GraphSyrControlGUI_2.Link( OincraNewCount , Icontrol_m3p1K )
-    LincraNewCountcontrol_m3p1K.AddCoord( 1 , 955 , 128 )
-    LincraNewCountcontrol_m3p1K.AddCoord( 2 , 954 , 258 )
+    LincraNewCountcontrol_m3p1K.AddCoord( 1 , 955 , 110 )
+    LincraNewCountcontrol_m3p1K.AddCoord( 2 , 953 , 250 )
     
     Llabel_beginNTtest_ISONEanInteger = GraphSyrControlGUI_2.Link( Olabel_beginNT , Itest_ISONEanInteger )
-    Llabel_beginNTtest_ISONEanInteger.AddCoord( 1 , 275 , 211 )
-    Llabel_beginNTtest_ISONEanInteger.AddCoord( 2 , 275 , 270 )
+    Llabel_beginNTtest_ISONEanInteger.AddCoord( 1 , 275 , 201 )
+    Llabel_beginNTtest_ISONEanInteger.AddCoord( 2 , 275 , 260 )
     
     Llabel_beginNTlabel_testNT = GraphSyrControlGUI_2.Link( Olabel_beginNT , Ilabel_testNT )
     
     Llabel_beginNTtest_ISEVENanInteger = GraphSyrControlGUI_2.Link( Olabel_beginNT , Itest_ISEVENanInteger )
-    Llabel_beginNTtest_ISEVENanInteger.AddCoord( 1 , 274 , 417 )
-    Llabel_beginNTtest_ISEVENanInteger.AddCoord( 2 , 275 , 270 )
+    Llabel_beginNTtest_ISEVENanInteger.AddCoord( 1 , 275 , 408 )
+    Llabel_beginNTtest_ISEVENanInteger.AddCoord( 2 , 275 , 261 )
     
     Llabel_beginKTlabel_testKT = GraphSyrControlGUI_2.Link( Olabel_beginKT , Ilabel_testKT )
-    Llabel_beginKTlabel_testKT.AddCoord( 1 , 476 , 294 )
+    Llabel_beginKTlabel_testKT.AddCoord( 1 , 476 , 282 )
     Llabel_beginKTlabel_testKT.AddCoord( 2 , 475 , 515 )
     Llabel_beginKTlabel_testKT.AddCoord( 3 , 260 , 515 )
-    Llabel_beginKTlabel_testKT.AddCoord( 4 , 260 , 298 )
+    Llabel_beginKTlabel_testKT.AddCoord( 4 , 260 , 280 )
     
     Llabel_testEvendiv2Gate = GraphSyrControlGUI_2.Link( Olabel_testEven , Idiv2Gate )
-    Llabel_testEvendiv2Gate.AddCoord( 1 , 724 , 498 )
-    Llabel_testEvendiv2Gate.AddCoord( 2 , 723 , 268 )
+    Llabel_testEvendiv2Gate.AddCoord( 1 , 722 , 480 )
+    Llabel_testEvendiv2Gate.AddCoord( 2 , 722 , 261 )
     
     Llabel_testOddm3p1Gate = GraphSyrControlGUI_2.Link( Olabel_testOdd , Im3p1Gate )
-    Llabel_testOddm3p1Gate.AddCoord( 1 , 698 , 132 )
-    Llabel_testOddm3p1Gate.AddCoord( 2 , 697 , 297 )
+    Llabel_testOddm3p1Gate.AddCoord( 1 , 698 , 114 )
+    Llabel_testOddm3p1Gate.AddCoord( 2 , 698 , 281 )
     
     Llabel_testNm3p1anOddInteger = GraphSyrControlGUI_2.Link( Olabel_testN , Im3p1anOddInteger )
-    Llabel_testNm3p1anOddInteger.AddCoord( 1 , 748 , 100 )
-    Llabel_testNm3p1anOddInteger.AddCoord( 2 , 747 , 325 )
+    Llabel_testNm3p1anOddInteger.AddCoord( 1 , 745 , 90 )
+    Llabel_testNm3p1anOddInteger.AddCoord( 2 , 747 , 301 )
     
     Llabel_testNdiv2anEvenInteger = GraphSyrControlGUI_2.Link( Olabel_testN , Idiv2anEvenInteger )
-    Llabel_testNdiv2anEvenInteger.AddCoord( 1 , 746 , 463 )
-    Llabel_testNdiv2anEvenInteger.AddCoord( 2 , 747 , 327 )
+    Llabel_testNdiv2anEvenInteger.AddCoord( 1 , 746 , 455 )
+    Llabel_testNdiv2anEvenInteger.AddCoord( 2 , 748 , 301 )
     
     Llabel_testKincraCount = GraphSyrControlGUI_2.Link( Olabel_testK , IincraCount )
-    Llabel_testKincraCount.AddCoord( 1 , 732 , 260 )
-    Llabel_testKincraCount.AddCoord( 2 , 732 , 354 )
+    Llabel_testKincraCount.AddCoord( 1 , 733 , 250 )
+    Llabel_testKincraCount.AddCoord( 2 , 734 , 321 )
     
     Llabel_testDefaultEndL_OneEvenDefault = GraphSyrControlGUI_2.Link( Olabel_testDefault , IEndL_OneEvenDefault )
     
     Lcontrol_m3p1Gatelabel_testGate = GraphSyrControlGUI_2.Link( Ocontrol_m3p1Gate , Ilabel_testGate )
-    Lcontrol_m3p1Gatelabel_testGate.AddCoord( 1 , 503 , 388 )
+    Lcontrol_m3p1Gatelabel_testGate.AddCoord( 1 , 504 , 344 )
     Lcontrol_m3p1Gatelabel_testGate.AddCoord( 2 , 505 , 5 )
     Lcontrol_m3p1Gatelabel_testGate.AddCoord( 3 , 1149 , 5 )
-    Lcontrol_m3p1Gatelabel_testGate.AddCoord( 4 , 1150 , 219 )
+    Lcontrol_m3p1Gatelabel_testGate.AddCoord( 4 , 1150 , 174 )
     
     Lcontrol_div2Gatelabel_beginGate = GraphSyrControlGUI_2.Link( Ocontrol_div2Gate , Ilabel_beginGate )
-    Lcontrol_div2Gatelabel_beginGate.AddCoord( 1 , 34 , 332 )
+    Lcontrol_div2Gatelabel_beginGate.AddCoord( 1 , 34 , 304 )
     Lcontrol_div2Gatelabel_beginGate.AddCoord( 2 , 34 , 592 )
     Lcontrol_div2Gatelabel_beginGate.AddCoord( 3 , 1145 , 586 )
-    Lcontrol_div2Gatelabel_beginGate.AddCoord( 4 , 1144 , 527 )
+    Lcontrol_div2Gatelabel_beginGate.AddCoord( 4 , 1145 , 499 )
     
     # Input datas
     Ilabel_beginNB.Input( 7 )

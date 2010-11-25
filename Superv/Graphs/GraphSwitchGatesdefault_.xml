@@ -28,11 +28,11 @@
 <node>
 <component-name>?</component-name>
     <interface-name>?</interface-name>
-    <node-name>GraphSwitchGatesdefault</node-name>
+    <node-name>GraphSwitchGatesDefault</node-name>
     <kind>1</kind>
     <coupled-node>?</coupled-node>
     <service>
-<service-name>GraphSwitchGatesdefault</service-name>
+<service-name>GraphSwitchGatesDefault_1</service-name>
      <inParameter-list>
 <inParameter>
 <inParameter-type>long</inParameter-type>
@@ -56,7 +56,7 @@
     <DataStream-list/>
     <PyFunction-list/>
     <creation-date>16/2/2005 - 10:40:8</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:31</lastmodification-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>JR</author>
     <container>?</container>
@@ -113,8 +113,8 @@
       <PyFunc><![CDATA[def  NextLoop(Index,Max,Min) :   ]]></PyFunc>
       <PyFunc><![CDATA[    Index = Index - 1   ]]></PyFunc>
       <PyFunc><![CDATA[    return Index,Max,Min   ]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -154,8 +154,8 @@
 <PyFunction>
 <FuncName>EndLoopGates</FuncName>
       <PyFunc><![CDATA[?]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -180,28 +180,22 @@
        <outParameter-name>Odd</outParameter-name>      </outParameter>
       <outParameter>
 <outParameter-type>long</outParameter-type>
-       <outParameter-name>Even</outParameter-name>      </outParameter>
-      <outParameter>
-<outParameter-type>long</outParameter-type>
-       <outParameter-name>default</outParameter-name>      </outParameter>     </outParameter-list>    </service>
+       <outParameter-name>Even</outParameter-name>      </outParameter>     </outParameter-list>    </service>
     <DataStream-list/>
     <PyFunction-list>
 <PyFunction>
 <FuncName>SwitchGates</FuncName>
-      <PyFunc><![CDATA[def SwitchGates(Index) :    ]]></PyFunc>
-      <PyFunc><![CDATA[    Odd = 0    ]]></PyFunc>
-      <PyFunc><![CDATA[    Even = 0    ]]></PyFunc>
-      <PyFunc><![CDATA[    default = 0 ]]></PyFunc>
-      <PyFunc><![CDATA[    if Index > 0 :  ]]></PyFunc>
-      <PyFunc><![CDATA[        if (Index & 1) == 1 :    ]]></PyFunc>
-      <PyFunc><![CDATA[            Odd = 1    ]]></PyFunc>
-      <PyFunc><![CDATA[        if (Index & 1) == 0 :    ]]></PyFunc>
-      <PyFunc><![CDATA[            Even = 1    ]]></PyFunc>
-      <PyFunc><![CDATA[    else : ]]></PyFunc>
-      <PyFunc><![CDATA[        default = 1 ]]></PyFunc>
-      <PyFunc><![CDATA[    return Odd,Even,default ]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+      <PyFunc><![CDATA[def SwitchGates(Index) :   ]]></PyFunc>
+      <PyFunc><![CDATA[    Odd = 0   ]]></PyFunc>
+      <PyFunc><![CDATA[    Even = 0   ]]></PyFunc>
+      <PyFunc><![CDATA[    if Index > 0 : ]]></PyFunc>
+      <PyFunc><![CDATA[        if (Index & 1) == 1 :   ]]></PyFunc>
+      <PyFunc><![CDATA[            Odd = 1   ]]></PyFunc>
+      <PyFunc><![CDATA[        if (Index & 1) == 0 :   ]]></PyFunc>
+      <PyFunc><![CDATA[            Even = 1   ]]></PyFunc>
+      <PyFunc><![CDATA[    return Odd,Even    ]]></PyFunc>     </PyFunction>    </PyFunction-list>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -227,8 +221,8 @@
       <PyFunc><![CDATA[    sleep(1) ]]></PyFunc>
       <PyFunc><![CDATA[    return ]]></PyFunc>
       <PyFunc><![CDATA[?]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -253,8 +247,8 @@
       <PyFunc><![CDATA[def IsOdd() : ]]></PyFunc>
       <PyFunc><![CDATA[    sleep(1) ]]></PyFunc>
       <PyFunc><![CDATA[    return  ]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -279,8 +273,8 @@
       <PyFunc><![CDATA[def IsEven() :  ]]></PyFunc>
       <PyFunc><![CDATA[    sleep(1) ]]></PyFunc>
       <PyFunc><![CDATA[    return  ]]></PyFunc>     </PyFunction>    </PyFunction-list>
-    <creation-date>16/2/2005 - 12:13:25</creation-date>
-    <lastmodification-date>16/2/2005 - 12:13:25</lastmodification-date>
+    <creation-date>16/2/2005 - 11:46:44</creation-date>
+    <lastmodification-date>16/2/2005 - 11:46:44</lastmodification-date>
     <editor-release>2.0</editor-release>
     <author>?</author>
     <container>?</container>
@@ -338,7 +332,7 @@
     <coord-list/>   </link>
    <link>
 <fromnode-name>SwitchGates</fromnode-name>
-    <fromserviceparameter-name>default</fromserviceparameter-name>
+    <fromserviceparameter-name>Default</fromserviceparameter-name>
     <tonode-name>EndSwitchGates</tonode-name>
     <toserviceparameter-name>Default</toserviceparameter-name>
     <coord-list/>   </link>
@@ -362,7 +356,7 @@
     <coord-list/>   </link>  </link-list>
   <data-list>
 <data>
-<fromnode-name>GraphSwitchGatesdefault</fromnode-name>
+<fromnode-name>GraphSwitchGatesDefault</fromnode-name>
     <fromserviceparameter-name>LoopGates__Index</fromserviceparameter-name>
     <tonode-name>LoopGates</tonode-name>
     <toserviceparameter-name>Index</toserviceparameter-name>
@@ -371,7 +365,7 @@
      <value>0</value>    </data-value>
     <coord-list/>   </data>
    <data>
-<fromnode-name>GraphSwitchGatesdefault</fromnode-name>
+<fromnode-name>GraphSwitchGatesDefault</fromnode-name>
     <fromserviceparameter-name>LoopGates__Max</fromserviceparameter-name>
     <tonode-name>LoopGates</tonode-name>
     <toserviceparameter-name>Max</toserviceparameter-name>
@@ -380,7 +374,7 @@
      <value>13</value>    </data-value>
     <coord-list/>   </data>
    <data>
-<fromnode-name>GraphSwitchGatesdefault</fromnode-name>
+<fromnode-name>GraphSwitchGatesDefault</fromnode-name>
     <fromserviceparameter-name>LoopGates__Min</fromserviceparameter-name>
     <tonode-name>LoopGates</tonode-name>
     <toserviceparameter-name>Min</toserviceparameter-name>

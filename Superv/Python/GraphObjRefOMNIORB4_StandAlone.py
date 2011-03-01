@@ -23,7 +23,7 @@ from SuperV import *
 import Engines
 def FindComponentInstance( ComponentRef ) :
     print "FindComponentInstance",ComponentRef
-    AddComponentObjRef = ComponentRef._narrow(Engines.Component)
+    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)
     print "FindComponentInstance",AddComponentObjRef
     TheContainer = AddComponentObjRef.GetContainerRef()
     print "FindComponentInstance",TheContainer
@@ -39,10 +39,7 @@ def defAddComponent( aContainer , aComponent ) :
     return ComponentRef
 
 AddComponent = defAddComponent( 'FactoryServer' , 'AddComponent' )
-AddComponent._narrow( Engines.Component ).ping()
+AddComponent._narrow( Engines.EngineComponent ).ping()
 
 ComponentRef = FindComponentInstance( AddComponent )
 ComponentRef.ping()
-
-
-

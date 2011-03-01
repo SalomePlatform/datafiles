@@ -375,7 +375,7 @@
       <PyFunc><![CDATA[def FindComponentInstance( ComponentRef ) :         ]]></PyFunc>
       <PyFunc><![CDATA[    MESSAGE("FindComponentInstance "+ str( ComponentRef ))      ]]></PyFunc>
       <PyFunc><![CDATA[    print "FindComponentInstance",ComponentRef        ]]></PyFunc>
-      <PyFunc><![CDATA[    AddComponentObjRef = ComponentRef._narrow(Engines.Component)         ]]></PyFunc>
+      <PyFunc><![CDATA[    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)         ]]></PyFunc>
       <PyFunc><![CDATA[    MESSAGE("FindComponentInstance")      ]]></PyFunc>
       <PyFunc><![CDATA[    print "FindComponentInstance",AddComponentObjRef        ]]></PyFunc>
       <PyFunc><![CDATA[    TheContainer = AddComponentObjRef.GetContainerRef()           ]]></PyFunc>
@@ -426,7 +426,7 @@
       <PyFunc><![CDATA[    print "FindComponentInstance_1 beginning"   ]]></PyFunc>
       <PyFunc><![CDATA[    MESSAGE("FindComponentInstance_1 "+ str( ComponentRef ) )       ]]></PyFunc>
       <PyFunc><![CDATA[    print "FindComponentInstance_1",ComponentRef          ]]></PyFunc>
-      <PyFunc><![CDATA[    AddComponentObjRef = ComponentRef._narrow(Engines.Component)           ]]></PyFunc>
+      <PyFunc><![CDATA[    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)           ]]></PyFunc>
       <PyFunc><![CDATA[    MESSAGE("FindComponentInstance_1")       ]]></PyFunc>
       <PyFunc><![CDATA[    print "FindComponentInstance_1",AddComponentObjRef          ]]></PyFunc>
       <PyFunc><![CDATA[    TheContainer = AddComponentObjRef.GetContainerRef()             ]]></PyFunc>

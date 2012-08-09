@@ -1,4 +1,4 @@
-#  Copyright (C) 2007-2008  CEA/DEN, EDF R&D, OPEN CASCADE
+#  Copyright (C) 2007-2011  CEA/DEN, EDF R&D, OPEN CASCADE
 #
 #  Copyright (C) 2003-2007  OPEN CASCADE, EADS/CCR, LIP6, CEA/DEN,
 #  CEDRAT, EDF R&D, LEG, PRINCIPIA R&D, BUREAU VERITAS
@@ -155,7 +155,7 @@ def DefGraphObjRefOMNIORB4() :
     PyFindComponentInstance.append( 'def FindComponentInstance( ComponentRef ) :         ' )
     PyFindComponentInstance.append( '    MESSAGE("FindComponentInstance "+ str( ComponentRef ))      ' )
     PyFindComponentInstance.append( '    print "FindComponentInstance",ComponentRef        ' )
-    PyFindComponentInstance.append( '    AddComponentObjRef = ComponentRef._narrow(Engines.Component)         ' )
+    PyFindComponentInstance.append( '    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)         ' )
     PyFindComponentInstance.append( '    MESSAGE("FindComponentInstance")      ' )
     PyFindComponentInstance.append( '    print "FindComponentInstance",AddComponentObjRef        ' )
     PyFindComponentInstance.append( '    TheContainer = AddComponentObjRef.GetContainerRef()           ' )
@@ -181,7 +181,7 @@ def DefGraphObjRefOMNIORB4() :
     PyFindComponentInstance_1.append( '    print "FindComponentInstance_1 beginning"   ' )
     PyFindComponentInstance_1.append( '    MESSAGE("FindComponentInstance_1 "+ str( ComponentRef ) )       ' )
     PyFindComponentInstance_1.append( '    print "FindComponentInstance_1",ComponentRef          ' )
-    PyFindComponentInstance_1.append( '    AddComponentObjRef = ComponentRef._narrow(Engines.Component)           ' )
+    PyFindComponentInstance_1.append( '    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)           ' )
     PyFindComponentInstance_1.append( '    MESSAGE("FindComponentInstance_1")       ' )
     PyFindComponentInstance_1.append( '    print "FindComponentInstance_1",AddComponentObjRef          ' )
     PyFindComponentInstance_1.append( '    TheContainer = AddComponentObjRef.GetContainerRef()             ' )

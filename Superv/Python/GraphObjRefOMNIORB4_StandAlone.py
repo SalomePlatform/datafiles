@@ -1,4 +1,4 @@
-#  Copyright (C) 2007-2008  CEA/DEN, EDF R&D, OPEN CASCADE
+#  Copyright (C) 2007-2011  CEA/DEN, EDF R&D, OPEN CASCADE
 #
 #  Copyright (C) 2003-2007  OPEN CASCADE, EADS/CCR, LIP6, CEA/DEN,
 #  CEDRAT, EDF R&D, LEG, PRINCIPIA R&D, BUREAU VERITAS
@@ -23,7 +23,7 @@ from SuperV import *
 import Engines
 def FindComponentInstance( ComponentRef ) :
     print "FindComponentInstance",ComponentRef
-    AddComponentObjRef = ComponentRef._narrow(Engines.Component)
+    AddComponentObjRef = ComponentRef._narrow(Engines.EngineComponent)
     print "FindComponentInstance",AddComponentObjRef
     TheContainer = AddComponentObjRef.GetContainerRef()
     print "FindComponentInstance",TheContainer
@@ -39,10 +39,7 @@ def defAddComponent( aContainer , aComponent ) :
     return ComponentRef
 
 AddComponent = defAddComponent( 'FactoryServer' , 'AddComponent' )
-AddComponent._narrow( Engines.Component ).ping()
+AddComponent._narrow( Engines.EngineComponent ).ping()
 
 ComponentRef = FindComponentInstance( AddComponent )
 ComponentRef.ping()
-
-
-

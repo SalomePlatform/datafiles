@@ -70,7 +70,7 @@ y=b
       <outport name="return" type="GEOM_Object"/>
    </service>
    <outnode name="StudyOutNode0" kind="study">
-      <parameter name="a" type="GEOM_Object" ref="/Geometry/YacsFuse"/>
+      <parameter name="a" type="GEOM_Object" ref="/GEOM_Superv_1/YacsFuse"/>
       <property name="StudyID" value="1"/>
    </outnode>
    <service name="SalomeNode1">

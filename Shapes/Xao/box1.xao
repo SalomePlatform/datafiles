@@ -421,14 +421,14 @@ So
         <component column="2" name="Blue" />
       </components>
       <steps count="2">
-        <step number="0" stamp="100">
+        <step number="1" stamp="100">
           <element index="0">
             <value component="0">100</value>
             <value component="1">110</value>
             <value component="2">120</value>
           </element>
         </step>
-        <step number="1" stamp="200">
+        <step number="2" stamp="200">
           <element index="0">
             <value component="0">255</value>
             <value component="1">0</value>

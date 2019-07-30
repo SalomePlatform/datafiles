@@ -420,7 +420,7 @@ So
         <component column="1" name="porosity"/>
       </components>
       <steps count="1">
-        <step number="0" stamp="10">
+        <step number="1" stamp="10">
           <element index="0">
             <value component="0">2</value>
             <value component="1">5</value>
